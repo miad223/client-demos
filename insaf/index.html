@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>ইনসাফ ডায়াগনস্টিক সেন্টার</title>
+    <meta name="description" content="ইনসাফ ডায়াগনস্টিক সেন্টার, আশুলিয়া। সঠিক রোগ নির্ণয়ে আপনার পাশে। প্রতিদিন সকাল ৮টা থেকে রাত ১০টা।" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f2f8f6;
+        --surface: #ffffff;
+        --ink: #0a2e29;
+        --muted: #4c6b64;
+        --teal: #0e7c6b;
+        --teal-deep: #075e50;
+        --teal-darkest: #05453b;
+        --mint: #e2f2ec;
+        --border: #d3e7df;
+        --wa: #128c4a;
+        --wa-hover: #0d7a3f;
+        --amber: #b45309;
+        --amber-bg: #fef3c7;
+        --green-dot: #22c55e;
+        --shadow: 0 10px 30px rgba(5, 69, 59, 0.08);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #061a17;
+          --surface: #0c2924;
+          --ink: #e8f5f1;
+          --muted: #a9c9c0;
+          --teal: #2bb79c;
+          --teal-deep: #0a4a3f;
+          --teal-darkest: #07362e;
+          --mint: #10362f;
+          --border: #1c453c;
+          --wa: #1da856;
+          --wa-hover: #23bd63;
+          --amber: #fbbf24;
+          --amber-bg: #3a2c07;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; }
+      button, input, select { font: inherit; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- top bar ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+      }
+      .topbar-inner {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 12px; min-height: 60px; padding-top: 6px; padding-bottom: 6px;
+      }
+      .wordmark {
+        font-weight: 700; font-size: 1.05rem; line-height: 1.25;
+        color: var(--teal-deep); text-decoration: none; letter-spacing: 0.01em;
+      }
+      @media (prefers-color-scheme: dark) { .wordmark { color: var(--ink); } }
+      .wordmark small { display: block; font-weight: 500; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; }
+      .top-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+      .lang-toggle {
+        display: inline-flex; border: 1px solid var(--border); border-radius: 999px;
+        overflow: hidden; background: var(--mint);
+      }
+      .lang-toggle button {
+        border: 0; background: transparent; color: var(--muted);
+        padding: 8px 14px; min-height: 38px; min-width: 52px;
+        font-weight: 600; font-size: 0.9rem; cursor: pointer;
+      }
+      .lang-toggle button[aria-pressed="true"] { background: var(--teal); color: #fff; }
+      .top-call {
+        display: inline-flex; align-items: center; gap: 7px;
+        background: var(--teal); color: #fff; text-decoration: none;
+        font-weight: 600; font-size: 0.95rem;
+        padding: 8px 16px; min-height: 38px; border-radius: 999px;
+      }
+      .top-call:hover { background: var(--teal-deep); }
+      .top-call svg { width: 16px; height: 16px; flex-shrink: 0; }
+      @media (max-width: 560px) {
+        .top-call span { display: none; }
+        .top-call { padding: 8px 12px; }
+        .wordmark { font-size: 0.98rem; }
+      }
+
+      /* ---------- hero ---------- */
+      .hero {
+        position: relative; overflow: hidden;
+        background: linear-gradient(150deg, var(--teal-deep) 0%, var(--teal-darkest) 78%);
+        color: #fff;
+      }
+      .hero::before, .hero::after {
+        content: ""; position: absolute; border-radius: 50%;
+        border: 1.5px solid rgba(255, 255, 255, 0.09); pointer-events: none;
+      }
+      .hero::before { width: 520px; height: 520px; right: -180px; top: -260px; }
+      .hero::after { width: 340px; height: 340px; right: -90px; top: -170px; }
+      .hero-ecg {
+        position: absolute; left: 0; right: 0; bottom: 6px; width: 100%; height: 54px;
+        opacity: 0.16; pointer-events: none;
+      }
+      .hero-inner {
+        position: relative; z-index: 1;
+        display: grid; grid-template-columns: 1.35fr 1fr; gap: 36px;
+        padding-top: 52px; padding-bottom: 64px; align-items: center;
+      }
+      .open-badge {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 999px; padding: 5px 14px 5px 11px;
+        font-size: 0.92rem; font-weight: 600;
+      }
+      .open-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green-dot); flex-shrink: 0; }
+      .open-badge.is-open .open-dot { animation: pulse 2s ease-in-out infinite; }
+      .open-badge.is-closed .open-dot { background: #f59e0b; }
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
+        50% { box-shadow: 0 0 0 6px rgba(34, 197, 94, 0); }
+      }
+      .hero h1 {
+        margin: 18px 0 6px; font-size: clamp(2.1rem, 5.4vw, 3.4rem);
+        line-height: 1.18; font-weight: 700; letter-spacing: 0.005em;
+      }
+      .hero .tagline { margin: 0; font-size: clamp(1.15rem, 2.6vw, 1.45rem); color: #bfe8db; font-weight: 500; }
+      .hero .hero-sub { margin: 16px 0 0; color: rgba(255, 255, 255, 0.82); max-width: 34em; font-size: 1.02rem; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 52px; padding: 12px 26px; border-radius: 14px;
+        font-weight: 700; font-size: 1.05rem; text-decoration: none;
+        border: 0; cursor: pointer; transition: background 0.15s ease, transform 0.15s ease;
+      }
+      .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+      .btn:active { transform: scale(0.98); }
+      .btn-call { background: #fff; color: var(--teal-darkest); }
+      .btn-call:hover { background: var(--mint); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-hover); }
+
+      .hero-card {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: var(--radius); padding: 22px 24px;
+        backdrop-filter: blur(6px);
+      }
+      .hero-card dl { margin: 0; display: grid; gap: 16px; }
+      .hero-card dt {
+        font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em;
+        text-transform: uppercase; color: #9fd8c8; margin-bottom: 2px;
+      }
+      .hero-card dd { margin: 0; font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
+      .hero-card dd a { text-decoration: none; }
+      .hero-card dd a:hover { text-decoration: underline; }
+
+      @media (max-width: 820px) {
+        .hero-inner { grid-template-columns: 1fr; gap: 28px; padding-top: 38px; padding-bottom: 52px; }
+        .hero-cta .btn { flex: 1 1 140px; padding: 12px 12px; gap: 7px; font-size: 1rem; white-space: nowrap; }
+        .hero-cta .btn svg { width: 18px; height: 18px; }
+      }
+
+      /* ---------- sections ---------- */
+      section.block { padding: 52px 0 8px; }
+      section.block:last-of-type { padding-bottom: 56px; }
+      .section-head { margin-bottom: 22px; }
+      .section-head h2 { margin: 0 0 6px; font-size: clamp(1.55rem, 3.4vw, 2rem); line-height: 1.3; font-weight: 700; color: var(--teal-deep); }
+      @media (prefers-color-scheme: dark) { .section-head h2 { color: var(--ink); } }
+      .section-head p { margin: 0; color: var(--muted); max-width: 42em; }
+
+      .services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+      .service-card {
+        background: var(--surface); border: 1px solid var(--border);
+        border-radius: var(--radius); padding: 24px 20px; box-shadow: var(--shadow);
+      }
+      .service-icon {
+        width: 52px; height: 52px; border-radius: 14px;
+        background: var(--mint); color: var(--teal);
+        display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+      }
+      .service-icon svg { width: 27px; height: 27px; }
+      .service-card h3 { margin: 0 0 6px; font-size: 1.18rem; line-height: 1.35; font-weight: 700; }
+      .service-card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+      @media (max-width: 900px) { .services { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 520px) {
+        .services { grid-template-columns: 1fr; gap: 12px; }
+        .service-card { display: flex; gap: 16px; align-items: flex-start; padding: 18px; }
+        .service-icon { margin-bottom: 0; flex-shrink: 0; }
+      }
+      .services-note {
+        margin-top: 18px; background: var(--mint); border: 1px solid var(--border);
+        border-radius: 14px; padding: 16px 20px; font-size: 1rem;
+        display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+      }
+      .services-note a { font-weight: 700; color: var(--teal-deep); text-decoration: none; white-space: nowrap; padding: 4px 0; }
+      @media (prefers-color-scheme: dark) { .services-note a { color: var(--teal); } }
+      .services-note a:hover { text-decoration: underline; }
+
+      /* ---------- appointment + visit ---------- */
+      .two-col { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: start; }
+      @media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+      .panel {
+        background: var(--surface); border: 1px solid var(--border);
+        border-radius: var(--radius); padding: 26px 24px; box-shadow: var(--shadow);
+      }
+      .panel h2 { margin: 0 0 6px; font-size: 1.5rem; line-height: 1.3; font-weight: 700; color: var(--teal-deep); }
+      @media (prefers-color-scheme: dark) { .panel h2 { color: var(--ink); } }
+      .panel .panel-sub { margin: 0 0 20px; color: var(--muted); }
+
+      form .field { margin-bottom: 16px; }
+      form label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 0.98rem; }
+      form input, form select {
+        width: 100%; min-height: 50px; padding: 11px 14px;
+        border: 1.5px solid var(--border); border-radius: 12px;
+        background: var(--bg); color: var(--ink); font-size: 1rem;
+      }
+      form input:focus, form select:focus {
+        outline: none; border-color: var(--teal);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 22%, transparent);
+      }
+      form input[aria-invalid="true"] { border-color: #dc2626; }
+      .form-error {
+        display: none; margin: 0 0 14px; padding: 11px 14px; border-radius: 12px;
+        background: #fef2f2; color: #b91c1c; font-weight: 600; font-size: 0.95rem;
+      }
+      @media (prefers-color-scheme: dark) { .form-error { background: #3b1113; color: #fca5a5; } }
+      .form-error.show { display: block; }
+      .btn-submit { width: 100%; }
+      .form-hint { margin: 12px 0 0; color: var(--muted); font-size: 0.92rem; text-align: center; }
+
+      .visit-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 18px; }
+      .visit-list li { display: flex; gap: 14px; align-items: flex-start; }
+      .visit-icon {
+        width: 42px; height: 42px; border-radius: 12px; flex-shrink: 0;
+        background: var(--mint); color: var(--teal);
+        display: flex; align-items: center; justify-content: center;
+      }
+      .visit-icon svg { width: 21px; height: 21px; }
+      .visit-list .v-label { font-size: 0.84rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+      .visit-list .v-value { font-weight: 600; font-size: 1.05rem; line-height: 1.45; }
+      .visit-list .v-value a { text-decoration: none; }
+      .visit-list .v-value a:hover { text-decoration: underline; }
+      .btn-map {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        width: 100%; min-height: 52px; padding: 12px 22px; border-radius: 14px;
+        background: var(--teal); color: #fff; font-weight: 700; font-size: 1.02rem; text-decoration: none;
+      }
+      .btn-map:hover { background: var(--teal-deep); }
+      .btn-map svg { width: 20px; height: 20px; }
+
+      /* ---------- footer ---------- */
+      footer {
+        background: var(--teal-darkest); color: rgba(255, 255, 255, 0.85);
+        padding: 36px 0 calc(36px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        margin-top: 8px;
+      }
+      .footer-inner { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: flex-start; justify-content: space-between; }
+      footer .f-name { font-weight: 700; font-size: 1.15rem; color: #fff; line-height: 1.35; }
+      footer .f-tag { color: #9fd8c8; }
+      footer .f-meta { font-size: 0.95rem; line-height: 1.7; }
+      footer .f-meta a { color: #fff; font-weight: 600; text-decoration: none; }
+      footer .f-meta a:hover { text-decoration: underline; }
+      footer .f-demo { width: 100%; font-size: 0.82rem; color: rgba(255, 255, 255, 0.5); border-top: 1px solid rgba(255,255,255,0.14); padding-top: 14px; }
+    </style>
+  </head>
+  <body>
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="wordmark" href="#top">
+          <span data-i18n="name">ইনসাফ ডায়াগনস্টিক সেন্টার</span>
+          <small data-i18n="nameSub">Insaf Diagnostic Centre</small>
+        </a>
+        <div class="top-actions">
+          <div class="lang-toggle" role="group" aria-label="Language / ভাষা">
+            <button type="button" id="langBn" aria-pressed="true">বাংলা</button>
+            <button type="button" id="langEn" aria-pressed="false">EN</button>
+          </div>
+          <a class="top-call" href="tel:+8801973530777">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>01973-530777</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero" id="top">
+      <svg class="hero-ecg" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+        <polyline points="0,32 180,32 205,32 220,12 238,50 252,32 420,32 445,32 460,12 478,50 492,32 660,32 685,32 700,12 718,50 732,32 900,32 925,32 940,12 958,50 972,32 1200,32" fill="none" stroke="#ffffff" stroke-width="2"/>
+      </svg>
+      <div class="wrap hero-inner">
+        <div>
+          <span class="open-badge" id="openBadge">
+            <span class="open-dot" aria-hidden="true"></span>
+            <span id="openText">…</span>
+          </span>
+          <h1 data-i18n="name">ইনসাফ ডায়াগনস্টিক সেন্টার</h1>
+          <p class="tagline" data-i18n="tagline">সঠিক রোগ নির্ণয়ে আপনার পাশে</p>
+          <p class="hero-sub" data-i18n="heroSub">আশুলিয়ায় অবস্থিত ডায়াগনস্টিক সেন্টার। পরীক্ষা বা সিরিয়ালের জন্য সরাসরি কল করুন, অথবা WhatsApp-এ বার্তা পাঠান।</p>
+          <div class="hero-cta">
+            <a class="btn btn-call" href="tel:+8801973530777">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span data-i18n="callBtn">কল করুন</span>
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/8801973530777" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>
+              <span data-i18n="waBtn">WhatsApp করুন</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <dl>
+            <div>
+              <dt data-i18n="hoursLabel">খোলার সময়</dt>
+              <dd data-i18n="hoursValue">প্রতিদিন সকাল ৮টা – রাত ১০টা</dd>
+            </div>
+            <div>
+              <dt data-i18n="addressLabel">ঠিকানা</dt>
+              <dd data-i18n="addressValue">আনোয়ার জং সড়ক, আশুলিয়া (খেজুর বাগান), সাভার, ঢাকা</dd>
+            </div>
+            <div>
+              <dt data-i18n="phoneLabel">ফোন</dt>
+              <dd><a href="tel:+8801973530777">01973-530777</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <main class="wrap">
+
+      <section class="block" aria-labelledby="servicesTitle">
+        <div class="section-head">
+          <h2 id="servicesTitle" data-i18n="servicesTitle">সেবাসমূহ</h2>
+          <p data-i18n="servicesSub">সেন্টারে পাওয়া সেবার সাধারণ বিভাগসমূহ নিচে দেওয়া হলো।</p>
+        </div>
+        <div class="services">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6.3L4.7 18a2 2 0 0 0 1.8 3h11a2 2 0 0 0 1.8-3L14 9.3V3"/><path d="M7.5 14h9"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="svc1Title">প্যাথলজি পরীক্ষা</h3>
+              <p data-i18n="svc1Text">রক্তসহ বিভিন্ন নমুনার পরীক্ষা-নিরীক্ষা।</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3.2"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="svc2Title">ইমেজিং</h3>
+              <p data-i18n="svc2Text">ছবি-ভিত্তিক রোগ নির্ণয়ের সেবা।</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="svc3Title">ইসিজি (ECG)</h3>
+              <p data-i18n="svc3Text">হৃদ্‌যন্ত্রের কার্যকলাপ পরীক্ষা।</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v5a4 4 0 0 0 8 0V3"/><path d="M5 3H4a1 1 0 0 0-1 1v1h2"/><path d="M13 3h1a1 1 0 0 1 1 1v1h-2"/><path d="M9 12v3a5 5 0 0 0 10 0v-1"/><circle cx="19" cy="11" r="2"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="svc4Title">ডাক্তারের পরামর্শ</h3>
+              <p data-i18n="svc4Text">চিকিৎসকের সঙ্গে পরামর্শের সুবিধা।</p>
+            </div>
+          </article>
+        </div>
+        <div class="services-note">
+          <span data-i18n="servicesNote">নির্দিষ্ট পরীক্ষার তালিকা ও মূল্য জানতে অনুগ্রহ করে সেন্টারে কল করুন।</span>
+          <a href="tel:+8801973530777">01973-530777</a>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="visitTitle">
+        <div class="two-col">
+
+          <div class="panel">
+            <h2 id="apptTitle" data-i18n="apptTitle">সিরিয়ালের জন্য আবেদন</h2>
+            <p class="panel-sub" data-i18n="apptSub">নিচের তথ্য পূরণ করুন। বাটনে চাপ দিলে WhatsApp খুলবে এবং তথ্যগুলো সেখানে লেখা থাকবে, শুধু পাঠিয়ে দিলেই হবে।</p>
+            <form id="apptForm" novalidate>
+              <p class="form-error" id="formError" role="alert"></p>
+              <div class="field">
+                <label for="fName" data-i18n="fNameLabel">আপনার নাম</label>
+                <input id="fName" name="name" type="text" autocomplete="name" data-i18n-ph="fNamePh" placeholder="নাম লিখুন" />
+              </div>
+              <div class="field">
+                <label for="fPhone" data-i18n="fPhoneLabel">মোবাইল নম্বর</label>
+                <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" data-i18n-ph="fPhonePh" placeholder="01XXXXXXXXX" />
+              </div>
+              <div class="field">
+                <label for="fService" data-i18n="fServiceLabel">সেবা</label>
+                <select id="fService" name="service"></select>
+              </div>
+              <div class="field">
+                <label for="fDate" data-i18n="fDateLabel">পছন্দের তারিখ</label>
+                <input id="fDate" name="date" type="date" />
+              </div>
+              <button type="submit" class="btn btn-wa btn-submit">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>
+                <span data-i18n="submitBtn">WhatsApp-এ পাঠান</span>
+              </button>
+              <p class="form-hint" data-i18n="formHint">পাঠানোর পর সিরিয়াল নিশ্চিত করতে সেন্টারের উত্তরের অপেক্ষা করুন।</p>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h2 id="visitTitle" data-i18n="visitTitle">ঠিকানা ও সময়</h2>
+            <p class="panel-sub" data-i18n="visitSub">সরাসরি এসে সেবা নিতে পারেন, অথবা আগে কল করে জেনে নিতে পারেন।</p>
+            <ul class="visit-list">
+              <li>
+                <span class="visit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="v-label" data-i18n="addressLabel">ঠিকানা</div>
+                  <div class="v-value" data-i18n="addressValue">আনোয়ার জং সড়ক, আশুলিয়া (খেজুর বাগান), সাভার, ঢাকা</div>
+                </div>
+              </li>
+              <li>
+                <span class="visit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <div>
+                  <div class="v-label" data-i18n="hoursLabel">খোলার সময়</div>
+                  <div class="v-value" data-i18n="hoursValue">প্রতিদিন সকাল ৮টা – রাত ১০টা</div>
+                </div>
+              </li>
+              <li>
+                <span class="visit-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <div class="v-label" data-i18n="phoneLabel">ফোন</div>
+                  <div class="v-value"><a href="tel:+8801973530777">01973-530777</a></div>
+                </div>
+              </li>
+            </ul>
+            <a class="btn-map" href="https://www.google.com/maps?q=23.889235,90.320567" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="mapBtn">Google Maps-এ দেখুন</span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <div>
+          <div class="f-name" data-i18n="name">ইনসাফ ডায়াগনস্টিক সেন্টার</div>
+          <div class="f-tag" data-i18n="tagline">সঠিক রোগ নির্ণয়ে আপনার পাশে</div>
+        </div>
+        <div class="f-meta">
+          <div data-i18n="addressValue">আনোয়ার জং সড়ক, আশুলিয়া (খেজুর বাগান), সাভার, ঢাকা</div>
+          <div><span data-i18n="hoursValue">প্রতিদিন সকাল ৮টা – রাত ১০টা</span> · <a href="tel:+8801973530777">01973-530777</a></div>
+        </div>
+        <div class="f-demo" data-i18n="demoNote">এটি একটি ডেমো ওয়েবসাইট।</div>
+      </div>
+    </footer>
+
+    <script>
+      var I18N = {
+        bn: {
+          name: "ইনসাফ ডায়াগনস্টিক সেন্টার",
+          nameSub: "Insaf Diagnostic Centre",
+          tagline: "সঠিক রোগ নির্ণয়ে আপনার পাশে",
+          heroSub: "আশুলিয়ায় অবস্থিত ডায়াগনস্টিক সেন্টার। পরীক্ষা বা সিরিয়ালের জন্য সরাসরি কল করুন, অথবা WhatsApp-এ বার্তা পাঠান।",
+          callBtn: "কল করুন",
+          waBtn: "WhatsApp করুন",
+          hoursLabel: "খোলার সময়",
+          hoursValue: "প্রতিদিন সকাল ৮টা – রাত ১০টা",
+          addressLabel: "ঠিকানা",
+          addressValue: "আনোয়ার জং সড়ক, আশুলিয়া (খেজুর বাগান), সাভার, ঢাকা",
+          phoneLabel: "ফোন",
+          servicesTitle: "সেবাসমূহ",
+          servicesSub: "সেন্টারে পাওয়া সেবার সাধারণ বিভাগসমূহ নিচে দেওয়া হলো।",
+          svc1Title: "প্যাথলজি পরীক্ষা",
+          svc1Text: "রক্তসহ বিভিন্ন নমুনার পরীক্ষা-নিরীক্ষা।",
+          svc2Title: "ইমেজিং",
+          svc2Text: "ছবি-ভিত্তিক রোগ নির্ণয়ের সেবা।",
+          svc3Title: "ইসিজি (ECG)",
+          svc3Text: "হৃদ্‌যন্ত্রের কার্যকলাপ পরীক্ষা।",
+          svc4Title: "ডাক্তারের পরামর্শ",
+          svc4Text: "চিকিৎসকের সঙ্গে পরামর্শের সুবিধা।",
+          servicesNote: "নির্দিষ্ট পরীক্ষার তালিকা ও মূল্য জানতে অনুগ্রহ করে সেন্টারে কল করুন।",
+          apptTitle: "সিরিয়ালের জন্য আবেদন",
+          apptSub: "নিচের তথ্য পূরণ করুন। বাটনে চাপ দিলে WhatsApp খুলবে এবং তথ্যগুলো সেখানে লেখা থাকবে, শুধু পাঠিয়ে দিলেই হবে।",
+          fNameLabel: "আপনার নাম",
+          fNamePh: "নাম লিখুন",
+          fPhoneLabel: "মোবাইল নম্বর",
+          fPhonePh: "01XXXXXXXXX",
+          fServiceLabel: "সেবা",
+          fDateLabel: "পছন্দের তারিখ",
+          submitBtn: "WhatsApp-এ পাঠান",
+          formHint: "পাঠানোর পর সিরিয়াল নিশ্চিত করতে সেন্টারের উত্তরের অপেক্ষা করুন।",
+          visitTitle: "ঠিকানা ও সময়",
+          visitSub: "সরাসরি এসে সেবা নিতে পারেন, অথবা আগে কল করে জেনে নিতে পারেন।",
+          mapBtn: "Google Maps-এ দেখুন",
+          demoNote: "এটি একটি ডেমো ওয়েবসাইট।",
+          openNow: "এখন খোলা আছে · রাত ১০টা পর্যন্ত",
+          closedNow: "এখন বন্ধ · সকাল ৮টায় খুলবে",
+          errFill: "অনুগ্রহ করে নাম, মোবাইল নম্বর ও তারিখ দিন।",
+          errPhone: "অনুগ্রহ করে সঠিক মোবাইল নম্বর দিন।",
+          services: ["প্যাথলজি পরীক্ষা", "ইমেজিং", "ইসিজি (ECG)", "ডাক্তারের পরামর্শ", "অন্যান্য"],
+          msgIntro: "আসসালামু আলাইকুম, আমি সিরিয়ালের জন্য আবেদন করতে চাই।",
+          msgName: "নাম", msgPhone: "মোবাইল", msgService: "সেবা", msgDate: "তারিখ"
+        },
+        en: {
+          name: "Insaf Diagnostic Centre",
+          nameSub: "ইনসাফ ডায়াগনস্টিক সেন্টার",
+          tagline: "By your side for accurate diagnosis",
+          heroSub: "A diagnostic centre in Ashulia. Call directly for tests or an appointment, or send a message on WhatsApp.",
+          callBtn: "Call now",
+          waBtn: "WhatsApp us",
+          hoursLabel: "Opening hours",
+          hoursValue: "Every day, 8:00 AM – 10:00 PM",
+          addressLabel: "Address",
+          addressValue: "Anwar Jang Sarak, Ashulia (Khezur Bagan), Savar, Dhaka",
+          phoneLabel: "Phone",
+          servicesTitle: "Services",
+          servicesSub: "The general categories of services available at the centre are listed below.",
+          svc1Title: "Pathology tests",
+          svc1Text: "Laboratory testing of blood and other samples.",
+          svc2Title: "Imaging",
+          svc2Text: "Image-based diagnostic services.",
+          svc3Title: "ECG",
+          svc3Text: "Testing of the heart's electrical activity.",
+          svc4Title: "Doctor consultation",
+          svc4Text: "Consultation with a doctor.",
+          servicesNote: "Please call the centre to confirm the specific test list and prices.",
+          apptTitle: "Request an appointment",
+          apptSub: "Fill in the details below. Tapping the button opens WhatsApp with your details already written, ready to send.",
+          fNameLabel: "Your name",
+          fNamePh: "Enter your name",
+          fPhoneLabel: "Mobile number",
+          fPhonePh: "01XXXXXXXXX",
+          fServiceLabel: "Service",
+          fDateLabel: "Preferred date",
+          submitBtn: "Send via WhatsApp",
+          formHint: "After sending, please wait for the centre to reply to confirm your appointment.",
+          visitTitle: "Address & hours",
+          visitSub: "Visit us in person, or call ahead to check before coming.",
+          mapBtn: "View on Google Maps",
+          demoNote: "This is a demo website.",
+          openNow: "Open now · until 10:00 PM",
+          closedNow: "Closed now · opens at 8:00 AM",
+          errFill: "Please enter your name, mobile number and date.",
+          errPhone: "Please enter a valid mobile number.",
+          services: ["Pathology tests", "Imaging", "ECG", "Doctor consultation", "Other"],
+          msgIntro: "Assalamu alaikum, I would like to request an appointment.",
+          msgName: "Name", msgPhone: "Mobile", msgService: "Service", msgDate: "Date"
+        }
+      };
+
+      var lang = "bn";
+      var serviceSelect = document.getElementById("fService");
+
+      function buildServiceOptions() {
+        var prev = serviceSelect.selectedIndex;
+        serviceSelect.innerHTML = "";
+        I18N[lang].services.forEach(function (label) {
+          var opt = document.createElement("option");
+          opt.textContent = label;
+          opt.value = label;
+          serviceSelect.appendChild(opt);
+        });
+        if (prev >= 0 && prev < serviceSelect.options.length) serviceSelect.selectedIndex = prev;
+      }
+
+      function dhakaNow() {
+        return new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Dhaka" }));
+      }
+
+      function updateOpenBadge() {
+        var now = dhakaNow();
+        var mins = now.getHours() * 60 + now.getMinutes();
+        var isOpen = mins >= 8 * 60 && mins < 22 * 60;
+        var badge = document.getElementById("openBadge");
+        badge.className = "open-badge " + (isOpen ? "is-open" : "is-closed");
+        document.getElementById("openText").textContent = isOpen ? I18N[lang].openNow : I18N[lang].closedNow;
+      }
+
+      function applyLang(next) {
+        lang = next;
+        document.documentElement.lang = lang;
+        document.title = I18N[lang].name;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (I18N[lang][key]) el.textContent = I18N[lang][key];
+        });
+        document.querySelectorAll("[data-i18n-ph]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n-ph");
+          if (I18N[lang][key]) el.setAttribute("placeholder", I18N[lang][key]);
+        });
+        document.getElementById("langBn").setAttribute("aria-pressed", lang === "bn" ? "true" : "false");
+        document.getElementById("langEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+        buildServiceOptions();
+        updateOpenBadge();
+      }
+
+      document.getElementById("langBn").addEventListener("click", function () { applyLang("bn"); });
+      document.getElementById("langEn").addEventListener("click", function () { applyLang("en"); });
+
+      // Date field: earliest selectable day is today in Dhaka.
+      (function () {
+        var now = dhakaNow();
+        var iso = now.getFullYear() + "-" +
+          String(now.getMonth() + 1).padStart(2, "0") + "-" +
+          String(now.getDate()).padStart(2, "0");
+        var dateInput = document.getElementById("fDate");
+        dateInput.min = iso;
+        dateInput.value = iso;
+      })();
+
+      document.getElementById("apptForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var t = I18N[lang];
+        var nameEl = document.getElementById("fName");
+        var phoneEl = document.getElementById("fPhone");
+        var dateEl = document.getElementById("fDate");
+        var errorEl = document.getElementById("formError");
+        var name = nameEl.value.trim();
+        var phone = phoneEl.value.trim();
+        var date = dateEl.value;
+
+        [nameEl, phoneEl, dateEl].forEach(function (el) { el.removeAttribute("aria-invalid"); });
+        errorEl.className = "form-error";
+        errorEl.textContent = "";
+
+        if (!name || !phone || !date) {
+          if (!name) nameEl.setAttribute("aria-invalid", "true");
+          if (!phone) phoneEl.setAttribute("aria-invalid", "true");
+          if (!date) dateEl.setAttribute("aria-invalid", "true");
+          errorEl.textContent = t.errFill;
+          errorEl.className = "form-error show";
+          return;
+        }
+        var digits = phone.replace(/[^0-9]/g, "");
+        if (digits.length < 11 || digits.length > 14) {
+          phoneEl.setAttribute("aria-invalid", "true");
+          errorEl.textContent = t.errPhone;
+          errorEl.className = "form-error show";
+          phoneEl.focus();
+          return;
+        }
+
+        var niceDate = date;
+        try {
+          niceDate = new Date(date + "T00:00:00").toLocaleDateString(
+            lang === "bn" ? "bn-BD" : "en-GB",
+            { weekday: "long", day: "numeric", month: "long", year: "numeric" }
+          );
+        } catch (err) { /* keep ISO date */ }
+
+        var message = t.msgIntro + "\n" +
+          t.msgName + ": " + name + "\n" +
+          t.msgPhone + ": " + phone + "\n" +
+          t.msgService + ": " + serviceSelect.value + "\n" +
+          t.msgDate + ": " + niceDate;
+
+        window.open("https://wa.me/8801973530777?text=" + encodeURIComponent(message), "_blank");
+      });
+
+      applyLang("bn");
+      setInterval(updateOpenBadge, 60000);
+    </script>
+  </body>
+</html>
