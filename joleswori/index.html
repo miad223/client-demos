@@ -109,6 +109,22 @@ footer{background:var(--deep2);color:#e8f2ec;padding:56px 0 34px}
 @media(max-width:600px){.section{padding:58px 0}.grid3,.grid4,.steps,.two{grid-template-columns:1fr}.proof{grid-template-columns:1fr 1fr}.hero{min-height:92vh}.hero-inner{padding-top:90px}
 .brand b{font-size:17px}.brand img{height:44px;max-width:110px}.lang-btn{padding:7px 11px}.swiper-slide img{height:300px}.foot{grid-template-columns:1fr}.btn{padding:13px 19px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+
+/* QA-FIX-20261210 */html,body{overflow-x:hidden}img{max-width:100%}h1,h2,h3,p,span,a,div{min-width:0}h1,h2,h3,p{overflow-wrap:break-word}
+@media(max-width:640px){.nav{gap:9px}.brand{gap:9px;flex:1}.brand img{height:40px;max-width:92px}.brand b{font-size:16px;white-space:normal}.brand small{display:none}.menu{display:none}.proof div{padding:13px 14px}.eyebrow{max-width:100%;white-space:normal}}
+
+/* QA-FIX2 */@media(min-width:961px){.mobile-bar{display:none}body{padding-bottom:0}.float-wa{bottom:26px}}
+
+/* QA-OVERFLOW */
+html,body{overflow-x:clip!important;max-width:100%}
+body{position:relative;width:100%}
+*,*::before,*::after{box-sizing:border-box}
+img,video,iframe,table{max-width:100%}
+section,header,footer,main{max-width:100%;overflow-x:clip}
+.wrap,.container{max-width:min(1180px,100%)}
+.float-wa{right:16px!important;left:auto!important;max-width:calc(100vw - 32px)}
+[class*="mobile"],[class*="mbar"],[class*="bottom-bar"]{left:0;right:0;max-width:100%}
+
 </style>
 </head><body>
 <header><div class="wrap nav">

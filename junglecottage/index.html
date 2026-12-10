@@ -164,6 +164,25 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 .bottom-bar a.bb-wa{background:var(--wa);color:#fff}
 .bottom-bar a.bb-call{background:var(--deep);color:#fff}
 @media(min-width:900px){.bottom-bar{display:none}}
+
+/* QA-FIX-20261210 */html,body{overflow-x:hidden}img{max-width:100%}h1,h2,h3,p,span,a,div{min-width:0}h1,h2,h3,p{overflow-wrap:break-word}
+.hero-photo{opacity:.92}
+.hero::after{background:linear-gradient(100deg,rgba(4,26,20,.74) 0%,rgba(4,26,20,.46) 52%,rgba(4,26,20,.08) 100%)}
+.proof-bar{background:rgba(4,26,20,.62)}
+@media(max-width:640px){.header-in{gap:9px}.brand-logo{width:46px;height:46px;border-radius:13px}.wm-name{font-size:16px}.wm-sub{font-size:9px;letter-spacing:.08em}.header-actions{gap:6px}.header-actions .btn{padding:9px 12px;font-size:14px}.eyebrow{max-width:100%}}
+
+/* QA-FIX2 */@media(max-width:640px){.header-actions .btn{padding:8px 10px}.lang-btn{padding:7px 10px}}
+
+/* QA-OVERFLOW */
+html,body{overflow-x:clip!important;max-width:100%}
+body{position:relative;width:100%}
+*,*::before,*::after{box-sizing:border-box}
+img,video,iframe,table{max-width:100%}
+section,header,footer,main{max-width:100%;overflow-x:clip}
+.wrap,.container{max-width:min(1180px,100%)}
+.float-wa{right:16px!important;left:auto!important;max-width:calc(100vw - 32px)}
+[class*="mobile"],[class*="mbar"],[class*="bottom-bar"]{left:0;right:0;max-width:100%}
+
 </style>
 </head>
 <body>
