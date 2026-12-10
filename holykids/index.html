@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Holy Kids School & College, Nayarhat, Ashulia, Savar, Dhaka. Admission Open 2027. Phone: 01715-075822.">
+<link rel="icon" href="data:,">
+<title>Holy Kids School &amp; College — Nayarhat, Ashulia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0b3d91; --blue-deep:#072a68; --blue-soft:#e8efff; --red:#d7263d; --red-deep:#b0122a;
+  --ink:#101c33; --muted:#46536b; --bg:#f4f7ff; --surface:#ffffff; --line:#d7e1f5;
+  --green:#128c4a; --gold:#f5b301; --header-bg:rgba(255,255,255,.96);
+  --shadow:0 18px 44px rgba(7,42,104,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --blue:#5b8cff; --blue-deep:#0a1f47; --blue-soft:#16294f; --red:#ff5468; --red-deep:#ff5468;
+    --ink:#eef3ff; --muted:#b8c4dd; --bg:#081226; --surface:#101e3a; --line:#24365c;
+    --header-bg:rgba(8,18,38,.96); --shadow:0 18px 44px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hind Siliguri",system-ui,sans-serif;font-size:17px;line-height:1.6;
+  padding-bottom:calc(64px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+}
+@media(min-width:900px){body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:"Archivo","Hind Siliguri",sans-serif;line-height:1.14;margin:0;letter-spacing:-.01em}
+html[lang="bn"] h1,html[lang="bn"] h2,html[lang="bn"] h3{font-family:"Hind Siliguri",sans-serif;letter-spacing:0}
+p{margin:0}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;background:var(--header-bg);
+  border-bottom:3px solid var(--red);backdrop-filter:blur(10px);
+}
+.header-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.wordmark{text-decoration:none;line-height:1.05;flex:1 1 auto;min-width:0}
+.wordmark .wm-name{
+  font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(19px,4.6vw,27px);
+  color:var(--blue);letter-spacing:-.02em;white-space:nowrap;
+}
+.wordmark .wm-name em{font-style:normal;color:var(--red)}
+.wordmark .wm-sub{
+  display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:11px;
+  letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:3px;white-space:nowrap;
+}
+nav.main{display:none;gap:26px;font-weight:600}
+nav.main a{text-decoration:none;padding:8px 2px}
+nav.main a:hover{color:var(--red)}
+@media(min-width:1020px){nav.main{display:flex}}
+.lang-toggle{display:flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden;flex:none}
+.lang-toggle button{
+  border:0;background:transparent;color:var(--blue);font:inherit;font-weight:700;
+  padding:6px 13px;min-height:38px;cursor:pointer;font-size:15px;
+}
+.lang-toggle button[aria-pressed="true"]{background:var(--blue);color:#fff}
+.header-actions{display:none;gap:10px;flex:none}
+@media(min-width:760px){.header-actions{display:flex}}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+  font-weight:700;border-radius:999px;padding:11px 22px;min-height:48px;border:2px solid transparent;
+  transition:transform .15s ease,background .15s ease;cursor:pointer;font-size:16.5px;font-family:inherit;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-call{background:var(--surface);border-color:var(--blue);color:var(--blue)}
+.btn-wa{background:var(--green);color:#fff}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px rgba(215,38,61,.32)}
+.btn-red:hover{background:var(--red-deep)}
+.btn-outline-w{background:transparent;border-color:rgba(255,255,255,.85);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(560px 320px at 88% -60px,rgba(245,179,1,.28),transparent 65%),
+    linear-gradient(135deg,var(--blue-deep) 0%,#0b3d91 58%,#1250b8 100%);
+  color:#fff;overflow:hidden;
+}
+.hero-in{display:grid;gap:34px;padding:44px 0 52px;align-items:center}
+@media(min-width:940px){.hero-in{grid-template-columns:1.08fr .92fr;padding:68px 0 76px}}
+.badge{
+  display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--red);color:#fff;
+  font-weight:700;border-radius:999px;padding:7px 16px;font-size:15.5px;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:#fff;opacity:.85}
+.hero h1{font-size:clamp(38px,8.4vw,66px);font-weight:800;margin:20px 0 6px}
+.hero .motto{font-size:clamp(19px,4.4vw,25px);font-weight:700;color:var(--gold)}
+.hero .tagline{font-size:18px;color:#d7e4ff;font-style:italic;margin-top:4px}
+.hero .sub{margin-top:16px;font-size:18.5px;color:#eaf0ff;max-width:34em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-ctas .btn{padding:14px 28px;font-size:17.5px}
+.hero-art{justify-self:center;width:min(480px,100%)}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 34px rgba(0,0,0,.28))}
+
+/* Proof bar */
+.proof{background:var(--surface);border-bottom:1px solid var(--line)}
+.proof-in{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 18px;padding:20px 0}
+@media(min-width:860px){.proof-in{grid-template-columns:repeat(4,1fr)}}
+.proof-item{display:flex;gap:11px;align-items:center;font-weight:700;font-size:16.5px;padding:8px 0}
+.proof-item svg{width:26px;height:26px;color:var(--red);flex:none}
+
+/* Sections */
+section.block{padding:56px 0 8px}
+@media(min-width:900px){section.block{padding:76px 0 12px}}
+.sec-head{max-width:44em;margin-bottom:30px}
+.sec-head h2{font-size:clamp(30px,6vw,44px);font-weight:800;color:var(--blue)}
+.sec-head h2 .accent{color:var(--red)}
+.sec-head p{color:var(--muted);margin-top:10px;font-size:18px}
+
+.cards{display:grid;gap:16px}
+@media(min-width:700px){.cards.why{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.cards.why{grid-template-columns:repeat(4,1fr)}}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 24px;
+  box-shadow:0 6px 20px rgba(7,42,104,.05);
+}
+.card .ic{
+  width:54px;height:54px;border-radius:16px;background:var(--blue-soft);color:var(--blue);
+  display:grid;place-items:center;margin-bottom:16px;
+}
+.card:nth-child(even) .ic{background:rgba(215,38,61,.1);color:var(--red)}
+.card .ic svg{width:28px;height:28px}
+.card h3{font-size:21px;font-weight:700;margin-bottom:7px}
+.card p{color:var(--muted);font-size:16.5px}
+
+@media(min-width:700px){.cards.fac{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.cards.fac{grid-template-columns:repeat(3,1fr)}}
+.fac .card{display:flex;align-items:center;gap:16px;padding:20px 22px}
+.fac .card .ic{margin:0;flex:none}
+.fac .card h3{margin:0;font-size:20px}
+
+/* Admission */
+.admission-grid{display:grid;gap:22px;align-items:start}
+@media(min-width:940px){.admission-grid{grid-template-columns:1fr 1fr}}
+.steps{display:grid;gap:14px}
+.step{
+  display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);
+  border-radius:20px;padding:22px;align-items:flex-start;
+}
+.step .num{
+  flex:none;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;
+  display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:800;font-size:20px;
+}
+.step:nth-child(2) .num{background:var(--blue)}
+.step h3{font-size:20px;margin-bottom:4px}
+.step p{color:var(--muted);font-size:16.5px}
+.step a{color:var(--blue);font-weight:700;text-decoration:none}
+
+form.enquiry{
+  background:var(--surface);border:1px solid var(--line);border-radius:24px;
+  padding:28px 24px;box-shadow:var(--shadow);
+}
+form.enquiry h3{font-size:25px;font-weight:800;color:var(--blue)}
+form.enquiry .form-sub{color:var(--muted);margin:6px 0 20px;font-size:16.5px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field input{
+  width:100%;font:inherit;padding:13px 15px;min-height:52px;border-radius:13px;
+  border:2px solid var(--line);background:var(--bg);color:var(--ink);
+}
+.field input:focus{outline:none;border-color:var(--blue)}
+form.enquiry .btn{width:100%;padding:15px;font-size:18px}
+.form-note{color:var(--muted);font-size:15px;margin-top:12px;text-align:center}
+
+/* Contact */
+.contact-card{
+  background:linear-gradient(135deg,var(--blue-deep),#0b3d91);color:#fff;border-radius:26px;
+  padding:34px 26px;display:grid;gap:24px;margin-bottom:64px;
+}
+@media(min-width:900px){.contact-card{grid-template-columns:1.1fr .9fr;padding:44px;align-items:center}}
+.contact-card h2{font-size:clamp(28px,5.6vw,40px);font-weight:800}
+.contact-lines{margin-top:16px;display:grid;gap:10px;font-size:18.5px}
+.contact-lines .row{display:flex;gap:11px;align-items:center}
+.contact-lines svg{width:22px;height:22px;color:var(--gold);flex:none}
+.contact-lines a{text-decoration:none;font-weight:700}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){.contact-actions{justify-content:flex-end}}
+
+/* Footer */
+footer{background:var(--blue-deep);color:#d7e4ff;padding:40px 0 34px}
+@media(prefers-color-scheme:dark){footer{background:#050f24}}
+.footer-in{display:grid;gap:18px}
+@media(min-width:800px){.footer-in{grid-template-columns:1fr auto;align-items:center}}
+footer .wordmark .wm-name{color:#fff}
+footer .wordmark .wm-sub{color:#9db4dd}
+footer .f-motto{font-weight:700;color:var(--gold);margin-top:12px;font-size:17px}
+footer .f-meta{font-size:16px}
+footer .f-meta a{color:#fff;font-weight:700;text-decoration:none}
+
+/* Mobile action bar */
+.mobile-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.2fr 1fr;
+  background:var(--header-bg);border-top:1px solid var(--line);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+@media(min-width:900px){.mobile-bar{display:none}}
+.mobile-bar a{
+  display:flex;align-items:center;justify-content:center;gap:7px;min-height:60px;
+  text-decoration:none;font-weight:700;font-size:16px;color:var(--blue);
+}
+.mobile-bar a svg{width:20px;height:20px}
+.mobile-bar a.primary{background:var(--green);color:#fff}
+.mobile-bar a.apply{background:var(--red);color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="wordmark" href="#top" aria-label="Holy Kids School and College">
+      <span class="wm-name">Holy <em>Kids</em></span>
+      <span class="wm-sub">School &amp; College</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#why" data-bn="কেন আমরা" data-en="Why Us">কেন আমরা</a>
+      <a href="#facilities" data-bn="সুবিধাসমূহ" data-en="Facilities">সুবিধাসমূহ</a>
+      <a href="#admission" data-bn="ভর্তি" data-en="Admission">ভর্তি</a>
+      <a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / ভাষা">
+      <button type="button" id="lang-bn" aria-pressed="true">বাংলা</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </div>
+    <div class="header-actions">
+      <a class="btn btn-call" href="tel:+8801715075822">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span data-bn="কল করুন" data-en="Call">কল করুন</span>
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/8801715075822" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="badge">
+          <span data-bn="ভর্তি চলছে ২০২৭" data-en="Admission Open 2027">ভর্তি চলছে ২০২৭</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span data-bn="প্রতিষ্ঠিত ২০১৫" data-en="Established 2015">প্রতিষ্ঠিত ২০১৫</span>
+        </span>
+        <h1 data-bn="আজ শিখুন... আগামীকাল নেতৃত্ব দিন..." data-en="Learn Today... Lead Tomorrow...">আজ শিখুন... আগামীকাল নেতৃত্ব দিন...</h1>
+        <p class="motto" data-bn="জ্ঞান • চরিত্র • উজ্জ্বল ভবিষ্যৎ" data-en="Knowledge • Character • Bright Future">জ্ঞান • চরিত্র • উজ্জ্বল ভবিষ্যৎ</p>
+        <p class="tagline" data-bn="প্রকৃত শিক্ষার দূরদর্শী প্রতিষ্ঠান" data-en="The visionary of real education">প্রকৃত শিক্ষার দূরদর্শী প্রতিষ্ঠান</p>
+        <p class="sub" data-bn="নয়ারহাট, আশুলিয়ায় অবস্থিত Holy Kids School &amp; College-এ ২০২৭ সালের ভর্তি চলছে। সরাসরি কল করুন অথবা হোয়াটসঅ্যাপে ভর্তির খোঁজ নিন।" data-en="Admission is open for 2027 at Holy Kids School &amp; College, Nayarhat, Ashulia. Call us directly or ask about admission on WhatsApp.">নয়ারহাট, আশুলিয়ায় অবস্থিত Holy Kids School &amp; College-এ ২০২৭ সালের ভর্তি চলছে। সরাসরি কল করুন অথবা হোয়াটসঅ্যাপে ভর্তির খোঁজ নিন।</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red" href="#admission" data-bn="ভর্তির জন্য আবেদন করুন" data-en="Apply for Admission">ভর্তির জন্য আবেদন করুন</a>
+          <a class="btn btn-wa" href="https://wa.me/8801715075822" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+            <span data-bn="হোয়াটসঅ্যাপে মেসেজ করুন" data-en="Message on WhatsApp">হোয়াটসঅ্যাপে মেসেজ করুন</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- Generic school illustration -->
+        <svg viewBox="0 0 520 400" role="img" aria-label="">
+          <circle cx="438" cy="66" r="40" fill="#f5b301"/>
+          <circle cx="438" cy="66" r="56" fill="none" stroke="#f5b301" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round" opacity=".7"/>
+          <ellipse cx="104" cy="74" rx="58" ry="20" fill="#ffffff" opacity=".85"/>
+          <ellipse cx="142" cy="62" rx="40" ry="17" fill="#ffffff" opacity=".85"/>
+          <rect x="118" y="158" width="284" height="196" rx="10" fill="#ffffff"/>
+          <rect x="98" y="132" width="324" height="34" rx="10" fill="#d7263d"/>
+          <path d="M260 74 L322 132 H198 Z" fill="#ffffff"/>
+          <rect x="256" y="40" width="6" height="42" fill="#ffffff"/>
+          <path d="M262 40 L302 50 L262 62 Z" fill="#f5b301"/>
+          <circle cx="260" cy="112" r="13" fill="#0b3d91"/>
+          <path d="M260 103 v9 l7 5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g fill="#bcd3ff">
+            <rect x="142" y="190" width="44" height="44" rx="6"/><rect x="204" y="190" width="44" height="44" rx="6"/>
+            <rect x="272" y="190" width="44" height="44" rx="6"/><rect x="334" y="190" width="44" height="44" rx="6"/>
+            <rect x="142" y="254" width="44" height="44" rx="6"/><rect x="334" y="254" width="44" height="44" rx="6"/>
+          </g>
+          <g stroke="#0b3d91" stroke-width="3">
+            <path d="M164 190v44M142 212h44M226 190v44M204 212h44M294 190v44M272 212h44M356 190v44M334 212h44M164 254v44M142 276h44M356 254v44M334 276h44"/>
+          </g>
+          <path d="M232 354 v-62 a28 28 0 0 1 56 0 v62 Z" fill="#0b3d91"/>
+          <circle cx="278" cy="326" r="4" fill="#f5b301"/>
+          <rect x="52" y="300" width="12" height="54" rx="5" fill="#7a4a21"/>
+          <circle cx="58" cy="272" r="38" fill="#2e9e5b"/><circle cx="32" cy="292" r="24" fill="#37b56a"/><circle cx="84" cy="292" r="24" fill="#37b56a"/>
+          <rect x="456" y="300" width="12" height="54" rx="5" fill="#7a4a21"/>
+          <circle cx="462" cy="272" r="38" fill="#2e9e5b"/><circle cx="436" cy="292" r="24" fill="#37b56a"/><circle cx="488" cy="292" r="24" fill="#37b56a"/>
+          <rect x="24" y="352" width="472" height="12" rx="6" fill="#2e9e5b"/>
+          <path d="M232 364 h56 l14 30 h-84 Z" fill="#d7e4ff"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Proof bar -->
+  <div class="proof">
+    <div class="wrap proof-in">
+      <div class="proof-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span data-bn="প্রতিষ্ঠিত ২০১৫" data-en="Established 2015">প্রতিষ্ঠিত ২০১৫</span>
+      </div>
+      <div class="proof-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <span data-bn="মাল্টিমিডিয়া ক্লাসরুম" data-en="Multimedia Classrooms">মাল্টিমিডিয়া ক্লাসরুম</span>
+      </div>
+      <div class="proof-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7 15h10"/></svg>
+        <span data-bn="কম্পিউটার ও বিজ্ঞান ল্যাব" data-en="Computer &amp; Science Labs">কম্পিউটার ও বিজ্ঞান ল্যাব</span>
+      </div>
+      <div class="proof-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+        <span data-bn="পরিবহন ও সিসিটিভি" data-en="Transport &amp; CCTV">পরিবহন ও সিসিটিভি</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why choose us -->
+  <section class="block" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span data-bn="কেন" data-en="Why choose">কেন</span> <span class="accent">Holy Kids?</span></h2>
+        <p data-bn="প্রতিটি শিশুর জ্ঞান, চরিত্র আর উজ্জ্বল ভবিষ্যতের জন্য আমাদের অঙ্গীকার।" data-en="Our commitment to every child's knowledge, character and bright future.">প্রতিটি শিশুর জ্ঞান, চরিত্র আর উজ্জ্বল ভবিষ্যতের জন্য আমাদের অঙ্গীকার।</p>
+      </div>
+      <div class="cards why">
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg></div>
+          <h3 data-bn="মানসম্মত শিক্ষা" data-en="Quality Education">মানসম্মত শিক্ষা</h3>
+          <p data-bn="শেখার মজবুত ভিত্তি গড়তে মানসম্মত শিক্ষার উপর জোর দেওয়া হয়।" data-en="A strong focus on quality education to build a solid foundation for learning.">শেখার মজবুত ভিত্তি গড়তে মানসম্মত শিক্ষার উপর জোর দেওয়া হয়।</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3 data-bn="অভিজ্ঞ শিক্ষকমণ্ডলী" data-en="Experienced Teachers">অভিজ্ঞ শিক্ষকমণ্ডলী</h3>
+          <p data-bn="অভিজ্ঞ শিক্ষকদের যত্ন আর দিকনির্দেশনায় প্রতিটি শিক্ষার্থী এগিয়ে যায়।" data-en="Every student moves forward with the care and guidance of experienced teachers.">অভিজ্ঞ শিক্ষকদের যত্ন আর দিকনির্দেশনায় প্রতিটি শিক্ষার্থী এগিয়ে যায়।</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+          <h3 data-bn="আধুনিক পাঠ্যক্রম" data-en="Modern Curriculum">আধুনিক পাঠ্যক্রম</h3>
+          <p data-bn="সময়ের সাথে তাল মিলিয়ে আধুনিক পাঠ্যক্রমে পড়াশোনা।" data-en="Learning through a modern curriculum that keeps pace with the times.">সময়ের সাথে তাল মিলিয়ে আধুনিক পাঠ্যক্রমে পড়াশোনা।</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <h3 data-bn="নিরাপদ ও বন্ধুত্বপূর্ণ পরিবেশ" data-en="Safe &amp; Friendly Environment">নিরাপদ ও বন্ধুত্বপূর্ণ পরিবেশ</h3>
+          <p data-bn="নিরাপদ ও বন্ধুত্বপূর্ণ পরিবেশে শিশুরা আনন্দে শেখে।" data-en="Children learn with joy in a safe and friendly environment.">নিরাপদ ও বন্ধুত্বপূর্ণ পরিবেশে শিশুরা আনন্দে শেখে।</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section class="block" id="facilities">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-bn="আমাদের সুবিধাসমূহ" data-en="Our Facilities">আমাদের সুবিধাসমূহ</h2>
+        <p data-bn="পড়াশোনা, প্রযুক্তি আর নিরাপত্তা — সবকিছু এক ক্যাম্পাসে।" data-en="Study, technology and safety — all on one campus.">পড়াশোনা, প্রযুক্তি আর নিরাপত্তা — সবকিছু এক ক্যাম্পাসে।</p>
+      </div>
+      <div class="cards fac">
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></div>
+          <h3 data-bn="নূরানী কুরআন" data-en="Nurani Quran">নূরানী কুরআন</h3>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M10 7.5l5 2.5-5 2.5z"/></svg></div>
+          <h3 data-bn="মাল্টিমিডিয়া ক্লাসরুম" data-en="Multimedia Classroom">মাল্টিমিডিয়া ক্লাসরুম</h3>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M2 20h20M9 9l-2 2 2 2M15 9l2 2-2 2"/></svg></div>
+          <h3 data-bn="কম্পিউটার ল্যাব" data-en="Computer Lab">কম্পিউটার ল্যাব</h3>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7 15h10"/></svg></div>
+          <h3 data-bn="বিজ্ঞান ল্যাব" data-en="Science Lab">বিজ্ঞান ল্যাব</h3>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 11h16M8 18v2M16 18v2"/><circle cx="7.5" cy="14" r=".6" fill="currentColor"/><circle cx="16.5" cy="14" r=".6" fill="currentColor"/></svg></div>
+          <h3 data-bn="পরিবহন সুবিধা" data-en="Transport">পরিবহন সুবিধা</h3>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+          <h3 data-bn="সিসিটিভি ক্যামেরা" data-en="CCTV Camera">সিসিটিভি ক্যামেরা</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission -->
+  <section class="block" id="admission">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span data-bn="ভর্তি" data-en="Admission">ভর্তি</span> <span class="accent" data-bn="চলছে ২০২৭" data-en="Open 2027">চলছে ২০২৭</span></h2>
+        <p data-bn="মাত্র তিনটি সহজ ধাপে ভর্তি সম্পন্ন করুন।" data-en="Complete admission in just three simple steps.">মাত্র তিনটি সহজ ধাপে ভর্তি সম্পন্ন করুন।</p>
+      </div>
+      <div class="admission-grid">
+        <div class="steps">
+          <div class="step">
+            <span class="num">1</span>
+            <div>
+              <h3 data-bn="কল বা হোয়াটসঅ্যাপ করুন" data-en="Call or WhatsApp">কল বা হোয়াটসঅ্যাপ করুন</h3>
+              <p><span data-bn="ভর্তির তথ্যের জন্য কল করুন" data-en="For admission information, call">ভর্তির তথ্যের জন্য কল করুন</span> <a href="tel:+8801715075822">01715-075822</a> <span data-bn="নম্বরে, অথবা পাশের ফর্মটি পূরণ করুন।" data-en="or fill in the form.">নম্বরে, অথবা পাশের ফর্মটি পূরণ করুন।</span></p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="num">2</span>
+            <div>
+              <h3 data-bn="ক্যাম্পাসে এসে দেখুন" data-en="Visit the Campus">ক্যাম্পাসে এসে দেখুন</h3>
+              <p data-bn="নয়ারহাট, আশুলিয়ায় আমাদের ক্যাম্পাসে এসে পরিবেশ ও সুবিধাগুলো নিজে দেখে নিন।" data-en="Come to our campus at Nayarhat, Ashulia and see the environment and facilities for yourself.">নয়ারহাট, আশুলিয়ায় আমাদের ক্যাম্পাসে এসে পরিবেশ ও সুবিধাগুলো নিজে দেখে নিন।</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="num">3</span>
+            <div>
+              <h3 data-bn="ভর্তি সম্পন্ন করুন" data-en="Complete Admission">ভর্তি সম্পন্ন করুন</h3>
+              <p data-bn="স্কুল অফিসে প্রয়োজনীয় প্রক্রিয়া শেষ করে ভর্তি নিশ্চিত করুন।" data-en="Finish the required process at the school office to confirm admission.">স্কুল অফিসে প্রয়োজনীয় প্রক্রিয়া শেষ করে ভর্তি নিশ্চিত করুন।</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="enquiry" id="enquiry-form">
+          <h3 data-bn="ভর্তির খোঁজ নিন" data-en="Admission Enquiry">ভর্তির খোঁজ নিন</h3>
+          <p class="form-sub" data-bn="তথ্যগুলো লিখুন, হোয়াটসঅ্যাপে সরাসরি স্কুলে পাঠিয়ে দেওয়া হবে।" data-en="Fill in the details and they will be sent straight to the school on WhatsApp.">তথ্যগুলো লিখুন, হোয়াটসঅ্যাপে সরাসরি স্কুলে পাঠিয়ে দেওয়া হবে।</p>
+          <div class="field">
+            <label for="f-student" data-bn="শিক্ষার্থীর নাম" data-en="Student Name">শিক্ষার্থীর নাম</label>
+            <input id="f-student" name="student" type="text" required autocomplete="off"
+                   data-bn-ph="শিক্ষার্থীর পুরো নাম" data-en-ph="Student's full name" placeholder="শিক্ষার্থীর পুরো নাম">
+          </div>
+          <div class="field">
+            <label for="f-guardian" data-bn="অভিভাবকের নাম" data-en="Guardian Name">অভিভাবকের নাম</label>
+            <input id="f-guardian" name="guardian" type="text" required autocomplete="off"
+                   data-bn-ph="অভিভাবকের পুরো নাম" data-en-ph="Guardian's full name" placeholder="অভিভাবকের পুরো নাম">
+          </div>
+          <div class="field">
+            <label for="f-phone" data-bn="মোবাইল নম্বর" data-en="Phone Number">মোবাইল নম্বর</label>
+            <input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel"
+                   data-bn-ph="01XXXXXXXXX" data-en-ph="01XXXXXXXXX" placeholder="01XXXXXXXXX">
+          </div>
+          <div class="field">
+            <label for="f-class" data-bn="যে ক্লাসে ভর্তি হতে চান" data-en="Class Applying For">যে ক্লাসে ভর্তি হতে চান</label>
+            <input id="f-class" name="class" type="text" required autocomplete="off"
+                   data-bn-ph="ক্লাসের নাম লিখুন" data-en-ph="Write the class name" placeholder="ক্লাসের নাম লিখুন">
+          </div>
+          <button class="btn btn-wa" type="submit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+            <span data-bn="হোয়াটসঅ্যাপে পাঠান" data-en="Send via WhatsApp">হোয়াটসঅ্যাপে পাঠান</span>
+          </button>
+          <p class="form-note" data-bn="বাটনে চাপ দিলে হোয়াটসঅ্যাপ খুলবে, তথ্যগুলো আগে থেকেই লেখা থাকবে।" data-en="Tapping the button opens WhatsApp with your details already filled in.">বাটনে চাপ দিলে হোয়াটসঅ্যাপ খুলবে, তথ্যগুলো আগে থেকেই লেখা থাকবে।</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <h2 data-bn="যোগাযোগ ও ঠিকানা" data-en="Contact &amp; Address">যোগাযোগ ও ঠিকানা</h2>
+          <div class="contact-lines">
+            <div class="row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-bn="নয়ারহাট, আশুলিয়া, সাভার, ঢাকা" data-en="Nayarhat, Ashulia, Savar, Dhaka">নয়ারহাট, আশুলিয়া, সাভার, ঢাকা</span>
+            </div>
+            <div class="row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+8801715075822">01715-075822</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-red" href="tel:+8801715075822" data-bn="এখনই কল করুন" data-en="Call Now">এখনই কল করুন</a>
+          <a class="btn btn-outline-w" href="https://www.google.com/maps/search/?api=1&amp;query=Holy+Kids+School+%26+College%2C+Nayarhat%2C+Ashulia%2C+Savar%2C+Dhaka" target="_blank" rel="noopener" data-bn="Google Maps-এ দেখুন" data-en="View on Google Maps">Google Maps-এ দেখুন</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-in">
+    <div>
+      <a class="wordmark" href="#top" aria-label="Holy Kids School and College">
+        <span class="wm-name">Holy <em>Kids</em></span>
+        <span class="wm-sub">School &amp; College</span>
+      </a>
+      <p class="f-motto" data-bn="জ্ঞান • চরিত্র • উজ্জ্বল ভবিষ্যৎ" data-en="Knowledge • Character • Bright Future">জ্ঞান • চরিত্র • উজ্জ্বল ভবিষ্যৎ</p>
+    </div>
+    <div class="f-meta">
+      <p data-bn="নয়ারহাট, আশুলিয়া, সাভার, ঢাকা" data-en="Nayarhat, Ashulia, Savar, Dhaka">নয়ারহাট, আশুলিয়া, সাভার, ঢাকা</p>
+      <p><span data-bn="প্রতিষ্ঠিত ২০১৫" data-en="Established 2015">প্রতিষ্ঠিত ২০১৫</span> · <a href="tel:+8801715075822">01715-075822</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile action bar -->
+<div class="mobile-bar">
+  <a href="tel:+8801715075822">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span data-bn="কল" data-en="Call">কল</span>
+  </a>
+  <a class="primary" href="https://wa.me/8801715075822" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <a class="apply" href="#admission" data-bn="ভর্তি" data-en="Apply">ভর্তি</a>
+</div>
+
+<script>
+(function(){
+  var lang = 'bn';
+  var btnBn = document.getElementById('lang-bn');
+  var btnEn = document.getElementById('lang-en');
+
+  function setLang(next){
+    lang = next;
+    document.documentElement.lang = next;
+    btnBn.setAttribute('aria-pressed', next === 'bn' ? 'true' : 'false');
+    btnEn.setAttribute('aria-pressed', next === 'en' ? 'true' : 'false');
+    var nodes = document.querySelectorAll('[data-bn]');
+    for (var i = 0; i < nodes.length; i++){
+      var val = nodes[i].getAttribute('data-' + next);
+      if (val !== null) nodes[i].textContent = val;
+    }
+    var inputs = document.querySelectorAll('[data-bn-ph]');
+    for (var j = 0; j < inputs.length; j++){
+      var ph = inputs[j].getAttribute('data-' + next + '-ph');
+      if (ph !== null) inputs[j].placeholder = ph;
+    }
+  }
+  btnBn.addEventListener('click', function(){ setLang('bn'); });
+  btnEn.addEventListener('click', function(){ setLang('en'); });
+
+  document.getElementById('enquiry-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var student  = document.getElementById('f-student').value.trim();
+    var guardian = document.getElementById('f-guardian').value.trim();
+    var phone    = document.getElementById('f-phone').value.trim();
+    var cls      = document.getElementById('f-class').value.trim();
+    var lines;
+    if (lang === 'bn'){
+      lines = [
+        'আসসালামু আলাইকুম, Holy Kids School & College-এ ভর্তির বিষয়ে জানতে চাই।',
+        'শিক্ষার্থীর নাম: ' + student,
+        'অভিভাবকের নাম: ' + guardian,
+        'মোবাইল নম্বর: ' + phone,
+        'যে ক্লাসে ভর্তি হতে চাই: ' + cls
+      ];
+    } else {
+      lines = [
+        'Hello, I would like to enquire about admission at Holy Kids School & College.',
+        'Student name: ' + student,
+        'Guardian name: ' + guardian,
+        'Phone: ' + phone,
+        'Class applying for: ' + cls
+      ];
+    }
+    var url = 'https://wa.me/8801715075822?text=' + encodeURIComponent(lines.join('\n'));
+    window.open(url, '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
