@@ -60,6 +60,30 @@ footer{background:var(--deep);color:#e8eef7;padding:56px 0 30px}footer img{width
 .mbar a{text-align:center;padding:11px 4px;text-decoration:none;font-weight:700;font-size:14px;color:var(--pri)}.mbar a i{display:block;font-size:19px;margin-bottom:2px}.mbar .mw{color:var(--wa)}
 @media(min-width:920px){.mbar{display:none}}.hours{width:100%;border-collapse:collapse}.hours td{padding:8px 4px;border-bottom:1px dashed var(--line);font-size:15px}.hours td:last-child{text-align:right;font-weight:700;color:var(--pri)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* QA fix 2026-12-10: no image files in folder - patterned hero panel, no fixed-height clipping, table + pill wrap */
+html,body{overflow-x:hidden}
+img{max-width:100%}
+.hero::after{content:"";position:absolute;right:-150px;top:-150px;width:460px;height:460px;border-radius:50%;border:70px solid rgba(255,255,255,.10);pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.noimg{height:auto;min-height:302px;background-image:radial-gradient(rgba(11,79,124,.16) 1.4px,transparent 1.5px),linear-gradient(140deg,var(--soft),#fff);background-size:24px 24px,auto}
+.slide .art{height:auto;min-height:332px}
+.pill{flex-wrap:wrap;max-width:100%}
+.bsub{letter-spacing:.02em}
+table.hours{width:100%;border-collapse:collapse}
+table.hours td{padding:6px 4px;vertical-align:top;overflow-wrap:anywhere}
+@media(max-width:640px){.pill{border-radius:18px}.bname{font-size:15px}.mark{width:46px;height:46px}}
+
+/* QA fix round2: mobile header crush (call lives in bottom bar) */
+@media(max-width:640px){.hbtns .btn-ghost{display:none}.bname{font-size:16px}}
+
+/* QA fix round3: horizontal overflow - clip (sticky-safe), viewport caps, floating WA inside viewport */
+html,body{overflow-x:clip;max-width:100%}
+section,header,footer,.wrap,.swiper,.marquee{max-width:100%}
+.swiper,.marquee{overflow:hidden}
+img,iframe,video,table{max-width:100%}
+img{height:auto}
+.float-wa,.fwa,.fab{right:16px}
 </style></head>
 <body>
 <header><div class="wrap hin"><a class="brand" href="#top"><span class="mark"><i class="fa-solid fa-hospital"></i></span><span><span class="bname"><span data-bn="চকরিয়া ইউনিক হাসপাতাল" data-en="Chakaria Unique Hospital">চকরিয়া ইউনিক হাসপাতাল</span></span><span class="bsub" style="display:block"><span data-bn="জনতা মার্কেট, চিরিঙ্গা • চকরিয়া, কক্সবাজার" data-en="Janata Market, Chiringa • Chakaria, Cox’s Bazar">জনতা মার্কেট, চিরিঙ্গা • চকরিয়া, কক্সবাজার</span></span></span></a>

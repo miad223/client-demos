@@ -96,6 +96,29 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;color:var(--pd)}
 .chip i{color:var(--a);margin-right:7px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* QA fix 2026-12-10: no image files in folder - patterned hero, float-card no longer overlaps panel, header fit */
+html,body{overflow-x:hidden}
+img{max-width:100%}
+.hero::after{content:"";position:absolute;right:-160px;top:-160px;width:440px;height:440px;border-radius:50%;border:64px solid rgba(14,124,134,.10);pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.designed{aspect-ratio:auto;min-height:330px}
+.float-card{position:static;margin-top:14px}
+.wm span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.eyebrow{flex-wrap:wrap;max-width:100%}
+@media(max-width:640px){.hbtns .btn-o span{display:none}.logo{width:46px;height:46px}.wm b{font-size:17px}.designed{min-height:290px;padding:26px}}
+
+/* QA fix round2: mobile header crush (call lives in bottom bar) */
+@media(max-width:640px){.hbtns .btn-o{display:none}.wm b{font-size:18px}}
+
+/* QA fix round3: horizontal overflow - clip (sticky-safe), viewport caps, floating WA inside viewport */
+html,body{overflow-x:clip;max-width:100%}
+section,header,footer,.wrap,.swiper,.marquee{max-width:100%}
+.swiper,.marquee{overflow:hidden}
+img,iframe,video,table{max-width:100%}
+img{height:auto}
+.float-wa,.fwa,.fab{right:16px}
+@media(max-width:640px){.wm b{white-space:normal;font-size:16px;line-height:1.15}}
 </style></head><body>
 <div class="topbar"><div class="wrap"><span><i class="fa-solid fa-location-dot"></i><span data-bn="উপজেলা স্বাস্থ্য কমপ্লেক্স রোড, মেঘনা, কুমিল্লা-৩৫১৫ (মেঘনা উপজেলা স্বাস্থ্য কমপ্লেক্সের কাছে)" data-en="Upazila Health Complex Road, Meghna, Cumilla-3515 (near Meghna Upazila Health Complex)">উপজেলা স্বাস্থ্য কমপ্লেক্স রোড, মেঘনা, কুমিল্লা-৩৫১৫ (মেঘনা উপজেলা স্বাস্থ্য কমপ্লেক্সের কাছে)</span></span><span><a href="tel:+8801796007452"><i class="fa-solid fa-phone"></i>01796-007452</a></span></div></div>
 <header><div class="wrap hin"><div class="logo" style="display:grid;place-items:center;background:linear-gradient(135deg,#083b4c,#12b5a5);color:#fff;font-family:Archivo;font-weight:900;font-size:20px">CD</div><a class="wm" href="#"><b>CITY <em>DIAGNOSTIC</em></b><span><span data-bn="ডায়াগনস্টিক ও কনসালটেশন সেন্টার · মেঘনা, কুমিল্লা" data-en="Diagnostic &amp; Consultation Center · Meghna, Cumilla">ডায়াগনস্টিক ও কনসালটেশন সেন্টার · মেঘনা, কুমিল্লা</span></span></a>
@@ -103,7 +126,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 <div class="hbtns"><button class="lang" id="langBtn">EN</button><a class="btn btn-o btn-sm" href="tel:+8801796007452"><i class="fa-solid fa-phone"></i><span data-bn="কল করুন" data-en="Call">কল করুন</span></a><a class="btn btn-wa btn-sm" target="_blank" href="https://wa.me/8801796007452"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></div></div></header>
 <div class="hero"><div class="wrap"><div>
 <span class="eyebrow"><i class="fa-solid fa-heart-pulse"></i><span data-bn="মেঘনা উপজেলা স্বাস্থ্য কমপ্লেক্সের কাছে" data-en="Near Meghna Upazila Health Complex">মেঘনা উপজেলা স্বাস্থ্য কমপ্লেক্সের কাছে</span></span>
-<h1>মেঘনায় নির্ভরযোগ্য <em>ডায়াগনস্টিক ও পরামর্শ</em> সেবা</h1><p class="lead"><span data-bn="সিটি ডায়াগনস্টিক এন্ড কনসালটেশন সেন্টার — মেঘনা ও আশপাশের এলাকার রোগীদের জন্য ডায়াগনস্টিক পরীক্ষা ও বিশেষজ্ঞ পরামর্শের সুবিধা, উপজেলা স্বাস্থ্য কমপ্লেক্স রোডে।" data-en="City Diagnostic &amp; Consultation Center — diagnostic investigations and specialist consultation for patients of Meghna and surrounding areas, on Upazila Health Complex Road.">সিটি ডায়াগনস্টিক এন্ড কনসালটেশন সেন্টার — মেঘনা ও আশপাশের এলাকার রোগীদের জন্য ডায়াগনস্টিক পরীক্ষা ও বিশেষজ্ঞ পরামর্শের সুবিধা, উপজেলা স্বাস্থ্য কমপ্লেক্স রোডে।</span></p>
+<h1><span data-bn="মেঘনায় নির্ভরযোগ্য " data-en="Reliable ">মেঘনায় নির্ভরযোগ্য </span><em><span data-bn="ডায়াগনস্টিক ও পরামর্শ" data-en="diagnostic &amp; consultation">ডায়াগনস্টিক ও পরামর্শ</span></em><span data-bn=" সেবা" data-en=" services in Meghna"> সেবা</span></h1><p class="lead"><span data-bn="সিটি ডায়াগনস্টিক এন্ড কনসালটেশন সেন্টার — মেঘনা ও আশপাশের এলাকার রোগীদের জন্য ডায়াগনস্টিক পরীক্ষা ও বিশেষজ্ঞ পরামর্শের সুবিধা, উপজেলা স্বাস্থ্য কমপ্লেক্স রোডে।" data-en="City Diagnostic &amp; Consultation Center — diagnostic investigations and specialist consultation for patients of Meghna and surrounding areas, on Upazila Health Complex Road.">সিটি ডায়াগনস্টিক এন্ড কনসালটেশন সেন্টার — মেঘনা ও আশপাশের এলাকার রোগীদের জন্য ডায়াগনস্টিক পরীক্ষা ও বিশেষজ্ঞ পরামর্শের সুবিধা, উপজেলা স্বাস্থ্য কমপ্লেক্স রোডে।</span></p>
 <div class="cta"><a class="btn btn-p" href="#appointment"><i class="fa-solid fa-calendar-check"></i><span data-bn="সিরিয়াল / অ্যাপয়েন্টমেন্ট নিন" data-en="Book Serial / Appointment">সিরিয়াল / অ্যাপয়েন্টমেন্ট নিন</span></a><a class="btn btn-wa" target="_blank" href="https://wa.me/8801796007452?text=Assalamu%20alaikum%2C%20City%20Diagnostic%20Meghna-te%20serial%20nite%20chai"><i class="fa-brands fa-whatsapp"></i><span data-bn="WhatsApp-এ মেসেজ করুন" data-en="Message on WhatsApp">WhatsApp-এ মেসেজ করুন</span></a><a class="btn btn-o" href="#services"><span data-bn="সেবাসমূহ দেখুন" data-en="View Services">সেবাসমূহ দেখুন</span></a></div>
 <div class="proof"><div><b>মেঘনা</b><span><span data-bn="কুমিল্লা-৩৫১৫" data-en="Cumilla-3515">কুমিল্লা-৩৫১৫</span></span></div><div><b>৬+</b><span><span data-bn="পরীক্ষার ধরন" data-en="Investigation types">পরীক্ষার ধরন</span></span></div><div><b>১</b><span><span data-bn="যোগাযোগ নম্বর" data-en="Contact number">যোগাযোগ নম্বর</span></span></div><div><b>কল করুন</b><span><span data-bn="সময় জানতে" data-en="For hours &amp; serial">সময় জানতে</span></span></div></div></div>
 <div class="hero-media" data-aos="zoom-in"><div class="designed"><div class="big">CITY<br>DIAGNOSTIC</div><p><span data-bn="প্যাথলজি · বায়োকেমিস্ট্রি · হেমাটোলজি · বিশেষজ্ঞ পরামর্শ" data-en="Pathology · Biochemistry · Haematology · Specialist Consultation">প্যাথলজি · বায়োকেমিস্ট্রি · হেমাটোলজি · বিশেষজ্ঞ পরামর্শ</span></p><div class="pulse-line"><svg viewBox="0 0 400 54" preserveAspectRatio="none"><polyline points="0,27 70,27 90,8 112,46 130,27 210,27 230,4 254,50 272,27 400,27" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg></div></div><div class="float-card"><i class="fa-solid fa-phone-volume"></i><div><b><span data-bn="তথ্য ও সিরিয়ালের জন্য কল করুন" data-en="Call for information &amp; serial">তথ্য ও সিরিয়ালের জন্য কল করুন</span></b><span>01796-007452</span></div></div></div>
