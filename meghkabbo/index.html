@@ -165,7 +165,12 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 .bottom-bar a.bb-call{background:var(--deep);color:#fff}
 @media(min-width:900px){.bottom-bar{display:none}}
 </style>
-</head>
+<style>/*qa-fix*/html,body{overflow-x:clip}img{max-width:100%}h1,h2,h3{overflow-wrap:break-word}.btn{max-width:100%;white-space:normal;text-align:center;min-height:48px}
+.hero-photo{opacity:1;object-position:center}
+.hero::after{background:linear-gradient(100deg,rgba(3,32,42,.84) 0%,rgba(3,32,42,.52) 54%,rgba(3,32,42,.10) 100%)}
+.brand-logo{object-fit:contain;background:#fff;padding:2px}
+@media(max-width:700px){.header-actions .btn-wa{display:none}.brand-logo{width:48px;height:48px}.header-in{gap:9px}.wordmark .wm-sub{letter-spacing:.08em}.hero-in{padding:52px 0 44px}}
+</style></head>
 <body>
 <header>
  <div class="wrap header-in">
