@@ -146,6 +146,23 @@ footer p,footer li{color:#b9c9e2;font-size:15.5px}footer ul{list-style:none;disp
 .reveal{opacity:0;transform:translateY(28px)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 @media(max-width:560px){section.block{padding:60px 0}.contact-card{padding:26px 20px}.topbar .hide-sm{display:none}}
+
+/* QA fix 2026-12-10: real logo as hero background watermark (masked), mobile wordmark wrap */
+.hero::before{background-image:url("logo.jpg"),radial-gradient(720px 420px at 88% -10%,rgba(255,255,255,.28),transparent 60%),radial-gradient(560px 380px at -8% 108%,rgba(0,0,0,.28),transparent 60%);background-size:min(560px,88vw) auto,auto,auto;background-position:right -80px center,0 0,0 0;background-repeat:no-repeat;opacity:.22;-webkit-mask-image:radial-gradient(circle at 90% 50%,#000 50%,transparent 76%);mask-image:radial-gradient(circle at 90% 50%,#000 50%,transparent 76%);pointer-events:none}
+@media(max-width:640px){.wm-name{white-space:normal;font-size:16.5px;line-height:1.2}.wm-sub{white-space:normal}.hero::before{background-size:430px auto,auto,auto;background-position:right -190px center,0 0,0 0;opacity:.15}}
+
+/* QA fix round2: desktop name truncation, mobile header crush, watermark visibility */
+.hero::before{background-position:56% center,0 0,0 0;opacity:.26;-webkit-mask-image:radial-gradient(circle at 62% 50%,#000 48%,transparent 74%);mask-image:radial-gradient(circle at 62% 50%,#000 48%,transparent 74%)}
+@media(max-width:1280px){.wm-name{font-size:20px}nav.main a{padding:9px 8px;font-size:14.5px}}
+@media(max-width:640px){.header-actions .btn-wa{display:none}.hero::before{background-position:right -190px center,0 0,0 0;opacity:.15}}
+
+/* QA fix round3: horizontal overflow - clip (sticky-safe), viewport caps, floating WA inside viewport */
+html,body{overflow-x:clip;max-width:100%}
+section,header,footer,.wrap,.swiper,.marquee{max-width:100%}
+.swiper,.marquee{overflow:hidden}
+img,iframe,video,table{max-width:100%}
+img{height:auto}
+.float-wa,.fwa,.fab{right:16px}
 </style></head><body>
 <div class="topbar"><div class="wrap"><span class="hide-sm"><i class="fa-solid fa-location-dot"></i><span data-bn>হাজী ফজলুর রহমান চত্বর, পূর্ব মুরাদনগর, আতুরার ডিপো, বায়েজিদ, চট্টগ্রাম</span><span data-en hidden>Haji Fazlur Rahman Chattar, Purba Muradnagar, Aturar Depot, Bayezid, Chattogram</span></span>
 <span><i class="fa-solid fa-bullhorn"></i><span data-bn>ভর্তি উৎসব ২০২৭ চলছে</span><span data-en hidden>Admission Festival 2027</span> &nbsp; <a href="tel:+8801819801974"><i class="fa-solid fa-phone"></i>01819-801974</a></span></div></div>
