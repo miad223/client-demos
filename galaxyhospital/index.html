@@ -152,8 +152,27 @@ footer a{display:block;padding:5px 0}footer a:hover{color:#fff}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .notice{display:flex;gap:14px;background:#fff8e8;border:1.5px solid #f2d492;border-radius:18px;padding:18px 20px;color:#5c4a12}
 .notice i{font-size:22px;color:#c98a04;margin-top:3px}
+/* QA-FIX */
+img{max-width:100%}h1,h2,h3,p,li{overflow-wrap:break-word}
+
+.brand>span{min-width:0}
+.about-visual h3,.about-visual p,.slide h3,.slide p{position:relative;z-index:1}
+@media(max-width:699px){.nav{gap:10px}.brand{gap:10px}.brand .wmark{width:46px;height:46px;font-size:21px;border-radius:14px}.brand b{font-size:15.5px}.brand small{font-size:12.5px}.nav-cta{gap:7px}.nav-cta .icon-btn{display:none}.lang-btn{padding:7px 12px}.burger{width:42px;height:42px}.hero .wrap{padding-top:44px}}
+
+.marquee,.btn-acc{background:#a86a00}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Hospital","name":"Galaxy Hospital &amp; Diagnostic Center","telephone":"+8801742222344","address":"Monipur Bazar, Hotapara, Gazipur Sadar, Gazipur"}</script>
+<style id="desktop-qa">
+/* desktop-qa + horizontal-overflow fix (phone qa-fix above untouched) */
+html,body{overflow-x:hidden!important;overflow-x:clip!important;max-width:100%}
+body{width:100%;position:relative}
+img,video,iframe,table{max-width:100%}
+.wrap,.container{max-width:min(1180px,100%)}
+section,header,footer,.hero,.marquee,.swiper{overflow-x:clip}
+.float-wa,.fab,.wa-float{right:16px!important;left:auto!important}
+.mobile-bar,.bottombar,.mbar{left:0!important;right:0!important;max-width:100%}
+@media(min-width:1200px){.nav{gap:12px}.brand b{font-size:16.5px}nav.links{gap:18px}nav.links a{white-space:nowrap}.brand{flex:1 1 auto}}
+</style>
 </head><body>
 <div class="topbar"><div class="wrap"><span><i class="fa-solid fa-location-dot"></i><span data-bn="মনিপুর বাজার, হোতাপাড়া, গাজীপুর সদর, গাজীপুর" data-en="Monipur Bazar, Hotapara, Gazipur Sadar, Gazipur">মনিপুর বাজার, হোতাপাড়া, গাজীপুর সদর, গাজীপুর</span></span>
 <span><a href="tel:+8801742222344"><i class="fa-solid fa-phone"></i>01742-222344</a></span></div></div>
