@@ -121,6 +121,19 @@ footer a:hover{color:var(--acc)}.fbrand{display:flex;gap:12px;align-items:center
 .notice i{margin-top:4px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Shurakkha Security and Logistics Ltd","telephone":"01889-883559","address":"27, Concord Emporium Shopping Complex, 253-254 Elephant Road, Katabon, Dhaka-1205"}</script>
+<style id="qa-fix">/* QA fix 2026-12-10: hero bg / header overlap / mobile+desktop overflow */html,body{overflow-x:clip}img{max-width:100%}.grid>*,[class*='-grid']>*{min-width:0}
+@media(max-width:1240px){nav.main{gap:16px}.hd{gap:10px}}
+@media(max-width:640px){.brand b{font-size:15.5px}.mark{width:46px;height:46px}}
+</style>
+<style id="qa-overflow">/* QA overflow fix 2026-12-10 */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+body{position:relative}
+main,section,header,footer{max-width:100%}
+section{overflow-x:clip}
+img{max-width:100%;height:auto}
+.float-wa,.floatwa{position:fixed!important;right:16px!important;left:auto!important;bottom:92px!important;max-width:calc(100vw - 32px);z-index:999}
+@media(min-width:900px){.float-wa,.floatwa{bottom:24px!important}}
+</style>
 </head><body><div class="topbar"><div class="wrap"><span><i class="fa-solid fa-location-dot"></i><span data-bn="২৭, কনকর্ড এম্পোরিয়াম শপিং কমপ্লেক্স, ২৫৩-২৫৪ এলিফ্যান্ট রোড, কাঁটাবন, ঢাকা-১২০৫" data-en="27, Concord Emporium Shopping Complex, 253-254 Elephant Road, Katabon, Dhaka-1205">২৭, কনকর্ড এম্পোরিয়াম শপিং কমপ্লেক্স, ২৫৩-২৫৪ এলিফ্যান্ট রোড, কাঁটাবন, ঢাকা-১২০৫</span></span>
 <span><i class="fa-solid fa-phone"></i><a href="tel:+8801889883559">01889-883559</a></span></div></div>
 <header><div class="wrap hd"><a class="brand" href="#top"><span class="mark"><i class="fa-solid fa-shield-halved"></i></span><span><b>Shurakkha Security</b><small data-bn="এলিফ্যান্ট রোড, কাঁটাবন, ঢাকা" data-en="Elephant Road, Katabon, Dhaka">এলিফ্যান্ট রোড, কাঁটাবন, ঢাকা</small></span></a>
