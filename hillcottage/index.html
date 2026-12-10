@@ -178,6 +178,26 @@ footer a{display:block;padding:5px 0}footer a:hover{color:var(--sun)}
  .hero-in{padding-top:120px}.stats{grid-template-columns:1fr 1fr 1fr;gap:9px}.stat b{font-size:21px}
 }
 @media(max-width:480px){.fac,.steps,.frow{grid-template-columns:1fr}.brand small{display:none}}
+/* QA-FIX */
+img{max-width:100%}h1,h2,h3,p,li{overflow-wrap:break-word}
+
+body{overflow-x:hidden}
+.brand>span{min-width:0}
+.about-img{margin-bottom:36px}
+@media(max-width:860px){.about-img img.float{right:0;bottom:-20px;height:180px}.about-img{margin-bottom:30px}}
+@media(max-width:560px){.hbar{gap:8px}.brand{gap:9px}.mark{width:44px;height:44px;font-size:20px;border-radius:12px}.brand b{font-size:15px;white-space:normal}.lang{padding:7px 10px}.hacts{gap:6px;margin-left:0}.burger{width:42px;height:42px}}
+
+</style>
+<style id="desktop-qa">
+/* desktop-qa + horizontal-overflow fix (phone qa-fix above untouched) */
+html,body{overflow-x:hidden!important;overflow-x:clip!important;max-width:100%}
+body{width:100%;position:relative}
+img,video,iframe,table{max-width:100%}
+.wrap,.container{max-width:min(1180px,100%)}
+section,header,footer,.hero,.marquee,.swiper{overflow-x:clip}
+.float-wa,.fab,.wa-float{right:16px!important;left:auto!important}
+.mobile-bar,.bottombar,.mbar{left:0!important;right:0!important;max-width:100%}
+@media(min-width:1200px){nav.main{gap:2px}nav.main a{padding:9px 10px;white-space:nowrap}.hero h1{max-width:920px}.about-img img.float{right:0}.badge-card{left:0}}
 </style>
 </head>
 <body>
