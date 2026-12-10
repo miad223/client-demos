@@ -134,6 +134,19 @@ footer.site h3{color:#fff;font-size:21px;margin-bottom:14px}footer.site a:hover{
 .toast.show{opacity:1;transform:translate(-50%,0)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Shamuda Waves Resort","telephone":"+8801618208978","address":{"@type":"PostalAddress","streetAddress":"Plot 23, Block C, Kolatoli Shark Point, Cox&#x27;s Bazar","addressCountry":"BD"}}</script>
+<style id="qa-fix">/* QA fix 2026-12-10: hero bg / header overlap / mobile+desktop overflow */html,body{overflow-x:clip}img{max-width:100%}.grid>*,[class*='-grid']>*{min-width:0}
+.hero-in{width:min(1180px,100% - 36px);margin-inline:auto}
+@media(max-width:760px){.hero-logo-bg img{width:148px;top:92px;right:18px}.hero-in{padding-top:262px}.brand img{width:44px;height:44px}.brand b{font-size:15.5px}.brand small{font-size:12px}.brand{gap:9px}.head-in{gap:8px}.lang-btn{padding:7px 12px;font-size:14px}.burger{width:42px;height:42px;flex:none}}
+</style>
+<style id="qa-overflow">/* QA overflow fix 2026-12-10 */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+body{position:relative}
+main,section,header,footer{max-width:100%}
+section{overflow-x:clip}
+img{max-width:100%;height:auto}
+.float-wa,.floatwa{position:fixed!important;right:16px!important;left:auto!important;bottom:92px!important;max-width:calc(100vw - 32px);z-index:999}
+@media(min-width:900px){.float-wa,.floatwa{bottom:24px!important}}
+</style>
 </head><body>
 <div id="progress"></div>
 <header class="site"><div class="wrap"><div class="head-in">
