@@ -114,6 +114,19 @@ footer a:hover{color:#fff}
 .mb-call{background:var(--c1);color:#fff}.mb-wa{background:var(--wa);color:#fff}.mb-dir{background:var(--soft);color:var(--c2)}
 .cta-band{background:linear-gradient(120deg,var(--c2),var(--c1));color:#fff;border-radius:28px;padding:44px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
 .cta-band h2{margin:0 0 8px;font-size:clamp(24px,3.4vw,34px)}.cta-band p{margin:0;color:#e6f4f0}
+
+/* QA fix: header mark/buttons clipped on mobile, nav wrap on desktop */
+html,body{overflow-x:clip}img{max-width:100%}.btn{white-space:nowrap}
+@media(max-width:640px){.hd-btns .btn-call,.hd-btns .btn-wa{display:none}.hd{gap:10px}.wordmark{flex:1 1 auto;gap:10px}.mark{width:44px;height:44px;flex:0 0 44px;font-size:16px}.wm-name{font-size:15px}.wm-sub{font-size:11.5px}}
+@media(min-width:1020px){nav.main{gap:16px;font-size:15px}nav.main a{white-space:nowrap}.wm-name{font-size:17.5px}.wordmark{max-width:440px}.hd-btns .btn{padding:10px 16px}}
+
+/* QA overflow fix: no horizontal scroll, float WA inside viewport */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+section,header,footer,main,.wrap,.hero{max-width:100%}
+.hero{overflow:hidden;overflow:clip}
+img{max-width:100%;height:auto}
+.float-wa{position:fixed;right:16px}
+@media(max-width:640px){.float-wa{bottom:88px}}
 </style></head><body>
 <div class="topbar"><div class="wrap"><span><i class="fa-solid fa-location-dot"></i> উপজেলা রোড, কাপাসিয়া, গাজীপুর</span>
 <span><a href="tel:+8801711106676"><i class="fa-solid fa-phone"></i> 01711-106676</a> &nbsp;·&nbsp; <span class="" data-bn="সিরিয়ালের জন্য কল করুন" data-en="Call for serial / appointment">সিরিয়ালের জন্য কল করুন</span></span></div></div>
