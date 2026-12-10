@@ -177,7 +177,15 @@ footer a:hover{color:var(--gold)}
 @media(min-width:900px){.mobile-bar{display:none}}
 .note{font-size:14.5px;color:var(--muted);margin-top:16px}
 </style>
-</head>
+<style id="qa-fix-20261210">/* QA fixes: overflow clip, header fit, hero image/contrast, mobile */html,body{overflow-x:clip;max-width:100%}section,header,footer{max-width:100%}img{max-width:100%;height:auto}
+.float-wa{right:16px}
+.wordmark{min-width:0}
+.wm-name{font-size:clamp(17px,4.4vw,24px)}
+.wm-sub{font-size:9.5px;letter-spacing:.15em;overflow:hidden;text-overflow:ellipsis}
+.hero-visual{background:rgba(255,255,255,.14)}
+@media(max-width:1180px){nav.main{gap:16px}}
+@media(max-width:560px){.badge{border-radius:18px}.header-in{gap:10px}}
+@media(max-width:560px){.wm-sub{font-size:8.5px;letter-spacing:.08em}}</style></head>
 <body>
 <div class="topbar"><div class="wrap topbar-in">
 <span><i class="fa-solid fa-location-dot"></i><span data-bn="জামতলী বাজার, উখিয়া, কক্সবাজার" data-en="Jamtoli Bazar, Ukhiya, Cox&#x27;s Bazar">জামতলী বাজার, উখিয়া, কক্সবাজার</span></span>
