@@ -92,7 +92,32 @@ footer .brand b{color:#fff}footer .brand small{color:#cfe3de}
 .mb-call{background:var(--c1);color:#fff}.mb-wa{background:#25d366;color:#06351a}
 @media(max-width:960px){nav.main{display:none}.hero .wrap{grid-template-columns:1fr;padding:46px 20px 40px}.g3,.g4{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.about-grid,.form-grid{grid-template-columns:1fr}.proof .wrap{grid-template-columns:repeat(2,1fr)}footer .cols{grid-template-columns:1fr}}
 @media(max-width:620px){.g3,.g4,.steps{grid-template-columns:1fr}.proof .wrap{grid-template-columns:1fr}.hbtns .btn{display:none}.mobile-bar{display:flex}.float-wa{bottom:96px}section{padding:52px 0}.brand b{font-size:16px}}
-</style></head><body>
+</style>
+<style id="qa-fix-20261210">/* QA fix: hero photo/logo/overlap */
+html,body{overflow-x:clip}
+img{max-width:100%}
+.btn{max-width:100%;text-align:center}
+p,a,li,td,th{overflow-wrap:break-word}
+.header-in,.hd,.hbar{min-width:0}
+.wordmark,.brand{min-width:0}
+@media(max-width:480px){
+ .header-in,.hd{gap:9px}
+ .lang-toggle button{padding:6px 9px}
+ .hero-ctas .btn,.hero-cta .btn{flex:1 1 100%}
+}
+
+.hero::after{content:"\f0f8";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;right:-30px;top:50%;transform:translateY(-50%);font-size:min(340px,62vw);line-height:1;color:rgba(255,255,255,.10);pointer-events:none}
+.hero{background-image:radial-gradient(rgba(255,255,255,.13) 1.4px,transparent 1.5px),linear-gradient(130deg,var(--c1) 0%,var(--c2) 78%);background-size:26px 26px,100% 100%}
+.hero .wrap{position:relative;z-index:2}
+@media(max-width:860px){.hbtns .btn{display:none}}
+@media(max-width:640px){
+ .brand b{font-size:15.5px}
+ .brand small{display:none}
+ .wordmark{width:46px;height:46px;flex-basis:46px}
+ .hero::after{right:-70px;opacity:.8}
+}
+</style>
+</head><body>
 <header><div class="wrap hbar">
 <a class="brand" href="#top"><span class="wordmark"><i class="fa-solid fa-hospital"></i></span><span><b><span class="" data-bn="লাইফজোন ইন্টারন্যাশনাল হাসপাতাল" data-en="LifeZone International Hospital">লাইফজোন ইন্টারন্যাশনাল হাসপাতাল</span></b><small><span class="" data-bn="জাজিরা, শরীয়তপুর" data-en="Zanjira, Shariatpur">জাজিরা, শরীয়তপুর</span></small></span></a>
 <nav class="main"><a href="#about"><span class="" data-bn="পরিচিতি" data-en="About">পরিচিতি</span></a><a href="#services"><span class="" data-bn="সেবাসমূহ" data-en="Services">সেবাসমূহ</span></a><a href="#facilities"><span class="" data-bn="সুবিধা" data-en="Facilities">সুবিধা</span></a><a href="#gallery"><span class="" data-bn="গ্যালারি" data-en="Gallery">গ্যালারি</span></a><a href="#faq"><span class="" data-bn="জিজ্ঞাসা" data-en="FAQ">জিজ্ঞাসা</span></a><a href="#contact"><span class="" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span></a></nav>
