@@ -118,6 +118,19 @@ footer a:hover{color:#fff}.foot-brand{display:flex;gap:13px;align-items:center;m
 .mobile-bar a i{display:block;font-size:20px;margin-bottom:2px}.mobile-bar a.wa{color:var(--green)}
 @media(min-width:920px){.mobile-bar{display:none}}
 .note{background:#fff8e6;border:1px solid #f0d48a;border-radius:16px;padding:16px 20px;font-weight:600;color:#5c4700;margin-top:22px}
+
+/* QA fix: header overlap mobile+desktop */
+html,body{overflow-x:clip}img{max-width:100%}.btn{white-space:nowrap}
+@media(max-width:640px){.hdr-actions .btn-wa{display:none}.wm-name{font-size:15.5px;line-height:1.3}.wordmark-badge{width:46px;height:46px;font-size:17px}.header-in{gap:9px}}
+@media(min-width:1100px){nav.main{gap:16px;font-size:15px}nav.main a{white-space:nowrap}.wm-name{font-size:20px;line-height:1.2}.wordmark{flex:0 1 360px}.hdr-actions .btn{padding:10px 16px;font-size:15px}.header-in{gap:11px}}
+
+/* QA overflow fix: no horizontal scroll, float WA inside viewport */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+section,header,footer,main,.wrap,.hero{max-width:100%}
+.hero{overflow:hidden;overflow:clip}
+img{max-width:100%;height:auto}
+.float-wa{position:fixed;right:16px}
+@media(max-width:640px){.float-wa{bottom:88px}}
 </style></head>
 <body data-wa="8801318336191" data-title-bn="রংপুর মহানগর ডিজিটাল ডায়াগনস্টিক অ্যান্ড কনসালটেশন সেন্টার — ধাপ, রংপুর | সিরিয়াল: 01318-336191" data-title-en="Rangpur Mohanagar Digital Diagnostic &amp; Consultation Centre — Dhap, Rangpur | Serial: 01318-336191">
 <div class="topbar"><div class="wrap topbar-in">

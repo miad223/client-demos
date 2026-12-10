@@ -164,6 +164,19 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 .bottom-bar a.bb-wa{background:var(--wa);color:#fff}
 .bottom-bar a.bb-call{background:var(--deep);color:#fff}
 @media(min-width:900px){.bottom-bar{display:none}}
+
+/* QA fix: header overlap mobile+desktop */
+html,body{overflow-x:clip}img{max-width:100%}.btn{white-space:nowrap}
+@media(max-width:640px){.header-actions .btn-wa{display:none}.wm-name{font-size:17px}.wm-sub{font-size:9.5px;letter-spacing:.08em}.brand-mark{width:46px;height:46px}.header-in{gap:9px}}
+@media(min-width:1020px){nav.main-nav{gap:15px;font-size:15px}nav.main-nav a{white-space:nowrap}.wm-name{font-size:21px}.wordmark{flex:0 1 auto}.header-actions .btn{padding:10px 15px;font-size:15px}.header-in{gap:11px}}
+
+/* QA overflow fix: no horizontal scroll, float WA inside viewport */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+section,header,footer,main,.wrap,.hero{max-width:100%}
+.hero{overflow:hidden;overflow:clip}
+img{max-width:100%;height:auto}
+.float-wa{position:fixed;right:16px}
+@media(max-width:640px){.float-wa{bottom:88px}}
 </style>
 </head>
 <body>
