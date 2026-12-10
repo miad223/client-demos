@@ -101,7 +101,24 @@ footer a{text-decoration:none}footer li{margin:8px 0}footer ul{list-style:none;p
 .note{background:#fff7ed;border:1px solid #fed7aa;color:#7c2d12;border-radius:16px;padding:16px 20px;margin-top:26px;display:flex;gap:12px}.note i{margin-top:4px;color:var(--a2)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<style>:root{--p:#0e7490;--p2:#164e63;--a:#f97316;--a2:#ea580c;--soft:#e0f2f7;--line:#cfe3ea;--bg:#f2f8fa}</style></head><body>
+<style>:root{--p:#0e7490;--p2:#164e63;--a:#f97316;--a2:#ea580c;--soft:#e0f2f7;--line:#cfe3ea;--bg:#f2f8fa}</style><style id="qa-fix">/* QA fix 2026-12-10: hero bg / header overlap / mobile+desktop overflow */html,body{overflow-x:clip}img{max-width:100%}.grid>*,[class*='-grid']>*{min-width:0}
+.brand{flex:0 1 auto}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:980px){.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{overflow-wrap:break-word}
+@media(max-width:1240px){nav.main{gap:16px}.hin{gap:10px}.brand b{font-size:20px}.hact .btn-o{display:none}}
+@media(max-width:640px){.brand b{font-size:15px}.hin{gap:8px}}
+</style>
+<style id="qa-overflow">/* QA overflow fix 2026-12-10 */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+body{position:relative}
+main,section,header,footer{max-width:100%}
+section{overflow-x:clip}
+img{max-width:100%;height:auto}
+.float-wa,.floatwa{position:fixed!important;right:16px!important;left:auto!important;bottom:92px!important;max-width:calc(100vw - 32px);z-index:999}
+@media(min-width:900px){.float-wa,.floatwa{bottom:24px!important}}
+.brand b{font-size:21px}@media(max-width:640px){.brand b{font-size:15px}}</style>
+</head><body>
 <div class="topbar"><div class="wrap"><span><i class="fa-solid fa-location-dot"></i><span data-bn="৭৩৪ আশরাফ সড়ক, বরিশাল সদর, বরিশাল" data-en="734 Ashraf Sharak, Barishal Sadar, Barishal">৭৩৪ আশরাফ সড়ক, বরিশাল সদর, বরিশাল</span></span>
 <span><i class="fa-regular fa-clock"></i><span data-bn="শনিবার–বৃহস্পতিবার: সকাল ৯টা – রাত ৯টা" data-en="Sat–Thu: 9:00 AM – 9:00 PM">শনিবার–বৃহস্পতিবার: সকাল ৯টা – রাত ৯টা</span> &nbsp; <a href="tel:+8801558243103"><i class="fa-solid fa-phone"></i>01558-243103</a></span></div></div>
 <header><div class="wrap hin">
