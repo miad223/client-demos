@@ -1,62 +1,749 @@
-<!DOCTYPE html>
-<html lang="bn"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unitechnique Bangladesh — Talbagh, Savar, Dhaka</title>
-<meta name="description" content="Unitechnique Bangladesh, Talbagh, Savar, Dhaka. Call 01730785050">
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Unitechnique Bangladesh — D91, Talbagh, Savar, Dhaka-1340. Industrial machinery, electrical equipment, automation products ও electromechanical spare parts-এর importer, exporter ও supplier. Schneider Electric, ETP/RO, dyeing machinery, cooling tower. ফোন: 01730-785050">
+<link rel="icon" href="logo.jpg">
+<title>Unitechnique Bangladesh — Industrial Machinery, Automation &amp; Spare Parts | Savar, Dhaka</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif;color:#16202a;background:#f7f9fb;line-height:1.65}
-header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);padding:12px 18px;display:flex;align-items:center;gap:12px}
-.mark{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,#334155,#0f172a);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;flex:none}
-.brand{font-weight:800;font-size:18px;line-height:1.25}
-.brand small{display:block;font-weight:600;color:#5b6b7a;font-size:13px}
-.lang{margin-left:auto;border:1.5px solid #334155;color:#334155;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;font-size:14px}
-.hero{background:linear-gradient(150deg,#334155,#0f172a);color:#fff;padding:64px 20px 72px;text-align:center}
-.hero h1{font-size:clamp(30px,7vw,52px);line-height:1.25;margin-bottom:12px}
-.hero p{font-size:clamp(17px,4vw,22px);opacity:.94;margin-bottom:30px}
-.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none}
-.btn-call{background:#fff;color:#0f172a}
-.btn-wa{background:#25d366;color:#06351a}
-.wrap{max-width:880px;margin:0 auto;padding:44px 20px}
-h2{font-size:27px;margin-bottom:14px;color:#0f172a}
-.about{font-size:18px;color:#33424f;margin-bottom:36px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:40px}
-.card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 4px 20px rgba(10,30,50,.07);font-size:17px;font-weight:600}
-.card::before{content:"✓";display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#334155;color:#fff;font-weight:800;margin-bottom:12px}
-.contact{background:#fff;border-radius:20px;padding:30px;box-shadow:0 4px 20px rgba(10,30,50,.07);text-align:center}
-.contact .ph{font-size:28px;font-weight:800;color:#0f172a;letter-spacing:.5px}
-.contact p{color:#5b6b7a;margin:6px 0 20px}
-footer{text-align:center;padding:30px 18px 44px;color:#6b7b8a;font-size:15px}
-.float-wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#06351a;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:10}
-[hidden]{display:none!important}
-</style></head><body>
-<header><div class="mark">U</div>
-<div class="brand"><span data-bn>ইউনিটেকনিক বাংলাদেশ</span><span data-en hidden>Unitechnique Bangladesh</span><small>তালবাগ, সাভার, ঢাকা</small></div>
-<button class="lang" onclick="toggleLang()" id="langBtn">English</button></header>
-<section class="hero">
-<h1><span data-bn>ইউনিটেকনিক বাংলাদেশ</span><span data-en hidden>Unitechnique Bangladesh</span></h1>
-<p><span data-bn>পণ্য ও সেবার তথ্যের জন্য যোগাযোগ করুন</span><span data-en hidden>Contact us for product & service information</span></p>
-<div class="btns">
-<a class="btn btn-call" href="tel:+8801730785050">📞 <span data-bn>কল করুন</span><span data-en hidden>Call now</span></a>
-<a class="btn btn-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener">WhatsApp</a>
-</div></section>
-<main class="wrap">
-<h2><span data-bn>আমাদের সম্পর্কে</span><span data-en hidden>About us</span></h2>
-<p class="about"><span data-bn>ইউনিটেকনিক বাংলাদেশ, তালবাগ, সাভার, ঢাকা। পণ্য ও সেবা সম্পর্কে জানতে কল করুন বা WhatsApp-এ মেসেজ পাঠান।</span><span data-en hidden>Unitechnique Bangladesh, Talbagh, Savar, Dhaka. Call or message us on WhatsApp for product and service information.</span></p>
-<div class="cards"><div class="card"><span data-bn>WhatsApp-এ সরাসরি যোগাযোগ</span><span data-en hidden>Direct WhatsApp contact</span></div><div class="card"><span data-bn>সাভার, ঢাকায় অফিস</span><span data-en hidden>Office in Savar, Dhaka</span></div><div class="card"><span data-bn>দ্রুত সাড়া পাওয়ার সুবিধা</span><span data-en hidden>Quick response</span></div></div>
-<div class="contact">
-<h2><span data-bn>যোগাযোগ করুন</span><span data-en hidden>Contact us</span></h2>
-<div class="ph">01730785050</div>
-<p>তালবাগ, সাভার, ঢাকা · Talbagh, Savar, Dhaka</p>
-<div class="btns">
-<a class="btn btn-call" style="background:#334155;color:#fff" href="tel:+8801730785050">📞 <span data-bn>কল করুন</span><span data-en hidden>Call now</span></a>
-<a class="btn btn-wa" href="https://wa.me/8801730785050?text=আসসালামু আলাইকুম, তথ্য জানতে চাই।" target="_blank" rel="noopener">WhatsApp <span data-bn>মেসেজ</span><span data-en hidden>message</span></a>
-</div></div>
+:root{
+  --green:#087a35;--green-deep:#054d21;--green-dark:#06351a;--green-soft:#e6f5ea;
+  --red:#d8232a;--red-deep:#b0121a;--ink:#12211a;--muted:#3d5547;--bg:#f3f8f4;
+  --surface:#ffffff;--line:#cfe3d4;--wa:#128c4a;--gold:#f2b705;
+  --header-bg:rgba(255,255,255,.96);--shadow:0 18px 44px rgba(5,77,33,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind Siliguri",system-ui,sans-serif;font-size:17px;line-height:1.62;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){body{padding-bottom:0}}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:"Archivo","Hind Siliguri",sans-serif;line-height:1.16;margin:0}
+html[lang="bn"] h1,html[lang="bn"] h2,html[lang="bn"] h3{font-family:"Hind Siliguri",sans-serif}
+p{margin:0}
+section{padding:64px 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.14em;font-size:13.5px}
+.kicker::before{content:"";width:30px;height:3px;background:var(--red);border-radius:2px}
+.sec-head h2{font-size:clamp(28px,5.4vw,42px);font-weight:800;margin:10px 0 10px;color:var(--green-dark)}
+.sec-head p{color:var(--muted);font-size:18px}
+header{position:sticky;top:0;z-index:60;background:var(--header-bg);border-bottom:3px solid var(--green);backdrop-filter:blur(10px)}
+.header-in{display:flex;align-items:center;gap:12px;padding:9px 0}
+.brand-logo{width:74px;height:46px;object-fit:contain;flex:none;background:#fff;border-radius:8px}
+.wordmark{text-decoration:none;line-height:1.05;flex:1 1 auto;min-width:0}
+.wm-name{font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(18px,4.4vw,26px);color:var(--green-dark);letter-spacing:-.01em;white-space:nowrap}
+.wm-name em{font-style:normal;color:var(--red)}
+.wm-sub{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:3px;white-space:nowrap}
+nav.main{display:none;gap:24px;font-weight:600}
+nav.main a{text-decoration:none;padding:8px 2px}
+nav.main a:hover{color:var(--red)}
+@media(min-width:1080px){nav.main{display:flex}}
+.lang-toggle{display:flex;border:2px solid var(--green);border-radius:999px;overflow:hidden;flex:none}
+.lang-toggle button{border:0;background:transparent;color:var(--green);font:inherit;font-weight:700;padding:6px 13px;min-height:38px;cursor:pointer;font-size:15px}
+.lang-toggle button[aria-pressed="true"]{background:var(--green);color:#fff}
+.header-actions{display:none;gap:10px;flex:none}
+@media(min-width:760px){.header-actions{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;border-radius:999px;padding:11px 22px;min-height:48px;border:2px solid transparent;transition:transform .15s ease,background .15s ease;cursor:pointer;font-size:16.5px;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn-call{background:var(--surface);border-color:var(--green);color:var(--green)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 26px rgba(216,35,42,.3)}
+.btn-red:hover{background:var(--red-deep)}
+.btn-outline-w{background:transparent;border-color:rgba(255,255,255,.9);color:#fff}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-deep)}
+.hero{color:#fff;overflow:hidden;background:radial-gradient(620px 340px at 90% -80px,rgba(242,183,5,.22),transparent 65%),radial-gradient(520px 420px at -10% 110%,rgba(216,35,42,.2),transparent 60%),linear-gradient(135deg,var(--green-dark) 0%,var(--green-deep) 52%,#0a7a38 100%)}
+.hero-in{display:grid;gap:36px;padding:46px 0 56px;align-items:center}
+@media(min-width:940px){.hero-in{grid-template-columns:1.05fr .95fr;padding:70px 0 80px}}
+.badge{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--red);color:#fff;font-weight:700;border-radius:999px;padding:7px 16px;font-size:15.5px}
+.hero h1{font-size:clamp(36px,8vw,62px);font-weight:800;margin:20px 0 8px}
+.hero h1 .hl{color:var(--gold)}
+.hero .tagline{font-size:clamp(18px,4vw,23px);font-weight:700;color:#bff0cd}
+.hero .sub{margin-top:15px;font-size:18.5px;color:#e9f7ec;max-width:35em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-ctas .btn{padding:14px 27px;font-size:17.5px}
+.hero-note{margin-top:16px;color:#d9f2df;font-weight:600}
+.hero-note i{color:var(--gold);margin-right:6px}
+.hero-art{justify-self:center;width:min(520px,100%)}
+.hero-art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 34px rgba(0,0,0,.3))}
+.proof{background:var(--surface);border-bottom:1px solid var(--line)}
+.proof-in{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 18px;padding:20px 0}
+@media(min-width:860px){.proof-in{grid-template-columns:repeat(4,1fr)}}
+.proof-item{display:flex;gap:11px;align-items:center;font-weight:700;font-size:16.5px;padding:8px 0}
+.proof-item i{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:12px;background:var(--green-soft);color:var(--green);font-size:19px}
+.about-grid{display:grid;gap:34px;align-items:start}
+@media(min-width:940px){.about-grid{grid-template-columns:1.1fr .9fr}}
+.about-grid .lead{font-size:19px}
+.about-grid p+p{margin-top:14px}
+.about-grid .body-text{color:var(--muted);font-size:17.5px}
+.fact-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.fact-card h3{font-size:21px;color:var(--green-dark);margin-bottom:16px}
+.fact-row{display:flex;gap:13px;padding:11px 0;border-top:1px solid var(--line);align-items:flex-start}
+.fact-row:first-of-type{border-top:0}
+.fact-row i{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--green-soft);color:var(--green)}
+.fact-row b{display:block}
+.fact-row span{color:var(--muted)}
+.fact-row a{text-decoration:none;font-weight:700;color:var(--green)}
+.brands{background:var(--green-dark);color:#fff;padding:48px 0}
+.brands .kicker{color:#8fe3ab}
+.brands h2{font-size:clamp(24px,4.6vw,34px);font-weight:800;margin:8px 0}
+.brands p{color:#d9f2df;max-width:52em}
+.brand-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+@media(min-width:860px){.brand-grid{grid-template-columns:repeat(5,1fr)}}
+.brand-tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:20px 16px;text-align:center}
+.brand-tile i{font-size:27px;color:var(--gold);display:block;margin-bottom:10px}
+.brand-tile b{font-family:"Archivo",sans-serif;font-size:17px;display:block;line-height:1.25}
+.brand-tile span{color:#cdeed6;font-size:14.5px;display:block;margin-top:5px;line-height:1.4}
+.svc-grid{display:grid;gap:20px}
+@media(min-width:700px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 28px rgba(5,77,33,.07);display:flex;flex-direction:column}
+.svc .ic{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,var(--green),var(--green-deep));color:#fff;margin-bottom:16px}
+.svc:nth-child(3n+2) .ic{background:linear-gradient(135deg,var(--red),var(--red-deep))}
+.svc h3{font-size:21px;color:var(--green-dark);margin-bottom:4px}
+.svc .brand-line{font-weight:700;color:var(--red);font-size:15px;margin-bottom:10px}
+.svc p{color:var(--muted)}
+.svc ul{margin:14px 0 0;padding:0;list-style:none}
+.svc li{padding:6px 0 6px 26px;position:relative;font-weight:500}
+.svc li::before{content:"\f00c";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;left:0;color:var(--green);font-size:14px;top:9px}
+.svc .ask{margin-top:auto;padding-top:18px}
+.svc .ask a{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:var(--green);text-decoration:none}
+.svc .ask a:hover{color:var(--red)}
+.catalogue{background:var(--surface);border-block:1px solid var(--line)}
+.chip-grid{display:flex;flex-wrap:wrap;gap:11px}
+.chip{display:inline-flex;align-items:center;gap:9px;background:var(--green-soft);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600}
+.chip i{color:var(--green)}
+.catalogue .note{margin-top:24px;background:#fff8e1;border:1px solid #f2d98c;border-radius:16px;padding:18px 22px;font-weight:600}
+.catalogue .note i{color:#b8860b;margin-right:8px}
+.zone-grid{display:grid;gap:14px}
+@media(min-width:700px){.zone-grid{grid-template-columns:repeat(3,1fr)}}
+.zone{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;gap:14px;align-items:center}
+.zone .num{width:46px;height:46px;flex:none;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:800}
+.zone b{display:block;line-height:1.35}
+.zone span{color:var(--muted);font-size:15px}
+.why{background:linear-gradient(135deg,var(--green-dark),var(--green-deep));color:#fff}
+.why .kicker{color:#8fe3ab}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:#d9f2df}
+.why-grid{display:grid;gap:18px}
+@media(min-width:700px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+.why-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:24px}
+.why-card i{font-size:28px;color:var(--gold);display:block;margin-bottom:13px}
+.why-card h3{font-size:20px;margin-bottom:8px}
+.why-card p{color:#e2f4e7}
+.swiper{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.slide-art{aspect-ratio:16/10;display:grid;place-items:center;text-align:center;color:#fff;padding:30px}
+.slide-art i{font-size:clamp(54px,10vw,88px);display:block;margin-bottom:16px;text-shadow:0 14px 30px rgba(0,0,0,.35)}
+.slide-art h3{font-size:clamp(22px,4.6vw,32px);font-weight:800}
+.slide-art p{color:#eaf7ed;max-width:34em;margin:8px auto 0}
+.sa1{background:linear-gradient(135deg,#054d21,#0a9a44)}
+.sa2{background:linear-gradient(135deg,#063a5e,#0b7ea8)}
+.sa3{background:linear-gradient(135deg,#6b1d5e,#b03a8c)}
+.sa4{background:linear-gradient(135deg,#0b4f6c,#1293b8)}
+.sa5{background:linear-gradient(135deg,#8a4b08,#d98a12)}
+.sa6{background:linear-gradient(135deg,#7a1218,#d8232a)}
+.swiper-pagination-bullet{background:#fff;opacity:.65}
+.swiper-pagination-bullet-active{background:var(--gold);opacity:1}
+.swiper-button-next,.swiper-button-prev{color:#fff}
+.steps{display:grid;gap:18px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.step .n{font-family:"Archivo",sans-serif;font-size:44px;font-weight:900;color:var(--green-soft);-webkit-text-stroke:2px var(--green);line-height:1}
+.step h3{font-size:19px;color:var(--green-dark);margin:12px 0 8px}
+.step p{color:var(--muted)}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:13px}
+.faq summary{font-weight:700;font-size:18px;cursor:pointer;color:var(--green-dark)}
+.faq details p{color:var(--muted);margin-top:10px}
+.contact{background:var(--surface);border-top:1px solid var(--line)}
+.contact-grid{display:grid;gap:26px}
+@media(min-width:940px){.contact-grid{grid-template-columns:.95fr 1.05fr}}
+.contact-card{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--bg)}
+.contact-card h3{font-size:22px;color:var(--green-dark);margin-bottom:16px}
+.map-frame{width:100%;height:300px;border:0;border-radius:16px;margin-top:18px}
+form.enquiry{display:grid;gap:14px}
+form.enquiry label{font-weight:700;display:block;margin-bottom:6px}
+form.enquiry input,form.enquiry select,form.enquiry textarea{width:100%;font:inherit;padding:13px 16px;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--ink)}
+form.enquiry input:focus,form.enquiry select:focus,form.enquiry textarea:focus{outline:3px solid rgba(8,122,53,.25);border-color:var(--green)}
+.cta-band{background:linear-gradient(120deg,var(--red-deep),var(--red));color:#fff;padding:48px 0}
+.cta-in{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.cta-band h2{font-size:clamp(25px,5vw,38px);font-weight:800}
+.cta-band p{color:#ffe3e4;margin-top:6px;font-size:18px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn-white{background:#fff;color:var(--red-deep)}
+footer{background:var(--green-dark);color:#d9f2df;padding:52px 0 34px}
+.foot-grid{display:grid;gap:30px}
+@media(min-width:860px){.foot-grid{grid-template-columns:1.3fr 1fr 1fr}}
+footer h3{color:#fff;font-size:19px;margin-bottom:14px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--gold)}
+.foot-links{list-style:none;margin:0;padding:0}
+.foot-links li{padding:5px 0}
+.foot-logo{background:#fff;border-radius:10px;padding:6px;width:110px;height:auto;margin-bottom:14px}
+.copy{border-top:1px solid rgba(255,255,255,.2);margin-top:36px;padding-top:20px;font-size:15px;color:#b9dfc2}
+.float-wa{position:fixed;right:18px;bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:55;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;font-size:30px;text-decoration:none;box-shadow:0 14px 32px rgba(0,0,0,.28)}
+@media(min-width:900px){.float-wa{bottom:26px}}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:56;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.mobile-bar a{display:flex;align-items:center;justify-content:center;gap:9px;padding:16px 8px;font-weight:700;text-decoration:none;font-size:17px}
+.mobile-bar .mb-call{color:var(--green)}
+.mobile-bar .mb-wa{background:var(--wa);color:#fff}
+@media(min-width:900px){.mobile-bar{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <img class="brand-logo" src="logo.jpg" alt="Unitechnique Bangladesh logo">
+    <a class="wordmark" href="#top">
+      <span class="wm-name">UNI<em>TECHNIQUE</em></span>
+      <span class="wm-sub">Bangladesh · Savar, Dhaka</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#about" data-bn="আমাদের সম্পর্কে" data-en="About">আমাদের সম্পর্কে</a>
+      <a href="#services" data-bn="পণ্য ও সেবা" data-en="Products &amp; Services">পণ্য ও সেবা</a>
+      <a href="#catalogue" data-bn="স্পেয়ার পার্টস" data-en="Spare Parts">স্পেয়ার পার্টস</a>
+      <a href="#zones" data-bn="কাজের এলাকা" data-en="Coverage">কাজের এলাকা</a>
+      <a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" id="btn-bn" aria-pressed="true">বাং</button>
+      <button type="button" id="btn-en" aria-pressed="false">EN</button>
+    </div>
+    <div class="header-actions">
+      <a class="btn btn-call" href="tel:+8801730785050"><i class="fa-solid fa-phone"></i><span data-bn="কল করুন" data-en="Call">কল করুন</span></a>
+      <a class="btn btn-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+<div class="hero">
+  <div class="wrap hero-in">
+    <div data-aos="fade-up">
+      <span class="badge"><i class="fa-solid fa-industry"></i>Engineering Works · Importer · Exporter · Supplier</span>
+      <h1 data-bn="শিল্পকারখানার মেশিনারি, অটোমেশন ও স্পেয়ার পার্টস — <span class='hl'>এক ঠিকানায়</span>" data-en="Industrial machinery, automation &amp; spare parts — <span class='hl'>under one roof</span>">শিল্পকারখানার মেশিনারি, অটোমেশন ও স্পেয়ার পার্টস — <span class="hl">এক ঠিকানায়</span></h1>
+      <p class="tagline" data-bn="Unitechnique Bangladesh — তালবাগ, সাভার, ঢাকা" data-en="Unitechnique Bangladesh — Talbagh, Savar, Dhaka">Unitechnique Bangladesh — তালবাগ, সাভার, ঢাকা</p>
+      <p class="sub" data-bn="আমরা industrial machinery, electrical equipment, automation products এবং electromechanical spare parts আমদানি, রপ্তানি, সরবরাহ ও বিতরণ করি। Knitting, dyeing, finishing ও garments শিল্পের জন্য genuine ও OEM স্পেয়ার পার্টসের নির্ভরযোগ্য উৎস।" data-en="We import, export, supply and distribute industrial machinery, electrical equipment, automation products and electromechanical spare parts — a reliable source of genuine and OEM spares for the knitting, dyeing, finishing and garments industry.">আমরা industrial machinery, electrical equipment, automation products এবং electromechanical spare parts আমদানি, রপ্তানি, সরবরাহ ও বিতরণ করি। Knitting, dyeing, finishing ও garments শিল্পের জন্য genuine ও OEM স্পেয়ার পার্টসের নির্ভরযোগ্য উৎস।</p>
+      <div class="hero-ctas">
+        <a class="btn btn-red" href="tel:+8801730785050"><i class="fa-solid fa-phone"></i>01730-785050</a>
+        <a class="btn btn-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="WhatsApp-এ জিজ্ঞাসা" data-en="Ask on WhatsApp">WhatsApp-এ জিজ্ঞাসা</span></a>
+        <a class="btn btn-outline-w" href="#services"><i class="fa-solid fa-gears"></i><span data-bn="পণ্য ও সেবা দেখুন" data-en="See products &amp; services">পণ্য ও সেবা দেখুন</span></a>
+      </div>
+      <p class="hero-note"><i class="fa-solid fa-location-dot"></i><span data-bn="D91, তালবাগ, সাভার, ঢাকা-১৩৪০ · info@unitechnique.com" data-en="D91, Talbagh, Savar, Dhaka-1340 · info@unitechnique.com">D91, তালবাগ, সাভার, ঢাকা-১৩৪০ · info@unitechnique.com</span></p>
+    </div>
+    <div class="hero-art" data-aos="zoom-in" aria-hidden="true">
+      <svg viewBox="0 0 520 420" role="img" aria-label="Industrial plant illustration">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafff0"/><stop offset="1" stop-color="#bfe9cb"/></linearGradient>
+          <linearGradient id="tank" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a7a38"/><stop offset=".5" stop-color="#12a34c"/><stop offset="1" stop-color="#054d21"/></linearGradient>
+          <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d7dde2"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#aeb9c2"/></linearGradient>
+        </defs>
+        <rect x="8" y="8" width="504" height="404" rx="28" fill="url(#sky)"/>
+        <circle cx="438" cy="70" r="34" fill="#f2b705"/>
+        <g fill="#ffffff" opacity=".9"><ellipse cx="110" cy="66" rx="52" ry="18"/><ellipse cx="150" cy="54" rx="38" ry="16"/><ellipse cx="330" cy="52" rx="44" ry="15"/></g>
+        <path d="M70 330 L92 150 Q150 128 208 150 L230 330 Z" fill="url(#tower)" stroke="#8fa3ad" stroke-width="3"/>
+        <ellipse cx="150" cy="148" rx="58" ry="14" fill="#7fb6c9"/>
+        <path d="M84 240 H216 M90 285 H210" stroke="#9db4bf" stroke-width="5"/>
+        <g fill="#ffffff" opacity=".85"><circle cx="128" cy="112" r="16"/><circle cx="156" cy="92" r="20"/><circle cx="186" cy="112" r="14"/></g>
+        <path d="M250 330 V210 L320 172 V210 L390 172 V330 Z" fill="#0b5c2b"/>
+        <path d="M250 210 L320 172 V210 L390 172" fill="none" stroke="#f2b705" stroke-width="7"/>
+        <g fill="#ffe9a8"><rect x="272" y="238" width="34" height="34" rx="4"/><rect x="330" y="238" width="34" height="34" rx="4"/><rect x="272" y="288" width="34" height="34" rx="4"/><rect x="330" y="288" width="34" height="34" rx="4"/></g>
+        <rect x="396" y="120" width="26" height="210" fill="#c33"/>
+        <rect x="390" y="108" width="38" height="16" rx="4" fill="#7a1218"/>
+        <g fill="#ffffff" opacity=".8"><circle cx="409" cy="82" r="13"/><circle cx="428" cy="62" r="17"/><circle cx="452" cy="46" r="12"/></g>
+        <rect x="436" y="246" width="58" height="84" rx="10" fill="url(#tank)"/>
+        <ellipse cx="465" cy="246" rx="29" ry="9" fill="#37c26b"/>
+        <path d="M436 278 H494 M436 304 H494" stroke="#dff5e5" stroke-width="4"/>
+        <path d="M230 300 H250 M390 300 H436" stroke="#44555e" stroke-width="9"/>
+        <rect x="8" y="330" width="504" height="82" fill="#0a7a38"/>
+        <path d="M8 330 H512" stroke="#f2b705" stroke-width="6"/>
+        <g font-family="Archivo,sans-serif" font-weight="800" fill="#ffffff">
+          <text x="36" y="372" font-size="21">ETP · RO · BOILER · PLC · HMI</text>
+          <text x="36" y="398" font-size="16" fill="#cdeed6">Schneider Electric · Automation · Spare Parts</text>
+        </g>
+        <g transform="translate(452 168)" fill="#f2b705">
+          <path d="M0-34 L8-22 L22-28 L24-12 L38-8 L30 4 L40 14 L26 20 L28 34 L14 30 L6 42 L-4 32 L-18 38 L-20 22 L-34 18 L-26 6 L-36-4 L-22-10 L-24-24 L-10-20 Z"/>
+          <circle r="13" fill="#054d21"/><circle r="6" fill="#fff"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+<div class="proof">
+  <div class="wrap proof-in">
+    <div class="proof-item"><i class="fa-solid fa-award"></i><span data-bn="Authorized distributor" data-en="Authorized distributor">Authorized distributor</span></div>
+    <div class="proof-item"><i class="fa-solid fa-gears"></i><span data-bn="Genuine ও OEM স্পেয়ার পার্টস" data-en="Genuine &amp; OEM spare parts">Genuine ও OEM স্পেয়ার পার্টস</span></div>
+    <div class="proof-item"><i class="fa-solid fa-map-location-dot"></i><span data-bn="৯টি বিজনেস জোনে কাজ" data-en="9 business zones covered">৯টি বিজনেস জোনে কাজ</span></div>
+    <div class="proof-item"><i class="fa-solid fa-shirt"></i><span data-bn="Knit composite textile ফোকাস" data-en="Knit composite textile focus">Knit composite textile ফোকাস</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="আমাদের সম্পর্কে" data-en="About us">আমাদের সম্পর্কে</span>
+      <h2 data-bn="ইঞ্জিনিয়ারিং-কেন্দ্রিক প্রতিষ্ঠান, সাভার থেকে সারা দেশের শিল্পে" data-en="An engineering-focused company, from Savar to industries nationwide">ইঞ্জিনিয়ারিং-কেন্দ্রিক প্রতিষ্ঠান, সাভার থেকে সারা দেশের শিল্পে</h2>
+    </div>
+    <div class="about-grid">
+      <div data-aos="fade-up">
+        <p class="lead" data-bn="Unitechnique Bangladesh একটি engineering-focused প্রতিষ্ঠান — industrial machinery, electrical equipment, automation products এবং electromechanical spare parts আমদানি, রপ্তানি, সরবরাহ ও বিতরণই আমাদের কাজ।" data-en="Unitechnique Bangladesh is an engineering-focused company engaged in importing, exporting, supplying and distributing industrial machinery, electrical equipment, automation products and electromechanical spare parts.">Unitechnique Bangladesh একটি engineering-focused প্রতিষ্ঠান — industrial machinery, electrical equipment, automation products এবং electromechanical spare parts আমদানি, রপ্তানি, সরবরাহ ও বিতরণই আমাদের কাজ।</p>
+        <p class="body-text" data-bn="আমাদের মূল কাজের ক্ষেত্র knit composite textile শিল্প — knitting, dyeing, finishing ও garments কারখানার মেশিনারি ও স্পেয়ার পার্টস। Dyeing ও finishing machinery, boiler, chiller, air compressor, ETP, RO ও ZLD plant-এর জন্য engineering design drawing, 2D layout, 3D model ও Bill of Quantities (BOQ) প্রস্তুতের কাজও আমাদের টিম করে থাকে।" data-en="Our core field is the knit composite textile industry — machinery and spare parts for knitting, dyeing, finishing and garments factories. Our team also prepares engineering design drawings, 2D layouts, 3D models and Bills of Quantities (BOQs) for dyeing and finishing machinery, boilers, chillers, air compressors, ETP, RO and ZLD plants.">আমাদের মূল কাজের ক্ষেত্র knit composite textile শিল্প — knitting, dyeing, finishing ও garments কারখানার মেশিনারি ও স্পেয়ার পার্টস। Dyeing ও finishing machinery, boiler, chiller, air compressor, ETP, RO ও ZLD plant-এর জন্য engineering design drawing, 2D layout, 3D model ও Bill of Quantities (BOQ) প্রস্তুতের কাজও আমাদের টিম করে থাকে।</p>
+        <p class="body-text" data-bn="Gas train manufacturing ও installation নিয়েও আমাদের production, assembly, electrical এবং site ও commissioning টিমের জন্য নিয়মিত technical training seminar হয়। আমাদের কাজের মূলনীতি — Safety, Security, Quality, Testing ও Error Prevention।" data-en="We also run technical training seminars on gas train manufacturing and installation for our production, assembly, electrical and site &amp; commissioning teams. Our core values: Safety, Security, Quality, Testing and Error Prevention.">Gas train manufacturing ও installation নিয়েও আমাদের production, assembly, electrical এবং site ও commissioning টিমের জন্য নিয়মিত technical training seminar হয়। আমাদের কাজের মূলনীতি — Safety, Security, Quality, Testing ও Error Prevention।</p>
+        <p class="body-text" data-bn="কোনো পণ্য, মডেল বা স্পেয়ার পার্টস সম্পর্কে জানতে চাইলে মডেল/স্পেসিফিকেশনসহ কল বা WhatsApp করুন — আমরা যাচাই করে জানিয়ে দেবো।" data-en="To enquire about any product, model or spare part, call or WhatsApp us with the model/specification — we will verify and get back to you.">কোনো পণ্য, মডেল বা স্পেয়ার পার্টস সম্পর্কে জানতে চাইলে মডেল/স্পেসিফিকেশনসহ কল বা WhatsApp করুন — আমরা যাচাই করে জানিয়ে দেবো।</p>
+      </div>
+      <aside class="fact-card" data-aos="fade-up">
+        <h3 data-bn="এক নজরে Unitechnique" data-en="Unitechnique at a glance">এক নজরে Unitechnique</h3>
+        <div class="fact-row"><i class="fa-solid fa-building"></i><div><b data-bn="প্রতিষ্ঠান" data-en="Company">প্রতিষ্ঠান</b><span>Unitechnique Bangladesh</span></div></div>
+        <div class="fact-row"><i class="fa-solid fa-briefcase"></i><div><b data-bn="ব্যবসার ধরন" data-en="Business">ব্যবসার ধরন</b><span>Engineering Works &amp; Importer, Exporter, Supplier</span></div></div>
+        <div class="fact-row"><i class="fa-solid fa-location-dot"></i><div><b data-bn="ঠিকানা" data-en="Address">ঠিকানা</b><span data-bn="D91, তালবাগ, সাভার, ঢাকা-১৩৪০, বাংলাদেশ" data-en="D91, Talbagh, Savar, Dhaka-1340, Bangladesh">D91, তালবাগ, সাভার, ঢাকা-১৩৪০, বাংলাদেশ</span></div></div>
+        <div class="fact-row"><i class="fa-solid fa-phone"></i><div><b data-bn="ফোন / WhatsApp" data-en="Phone / WhatsApp">ফোন / WhatsApp</b><a href="tel:+8801730785050">+880 1730-785050</a></div></div>
+        <div class="fact-row"><i class="fa-solid fa-envelope"></i><div><b data-bn="ইমেইল" data-en="Email">ইমেইল</b><a href="mailto:info@unitechnique.com">info@unitechnique.com</a></div></div>
+        <div class="fact-row"><i class="fa-solid fa-globe"></i><div><b data-bn="ওয়েবসাইট" data-en="Website">ওয়েবসাইট</b><span>www.unitechnique.com</span></div></div>
+        <div class="fact-row"><i class="fa-solid fa-clock"></i><div><b data-bn="অফিস সময়" data-en="Office hours">অফিস সময়</b><span data-bn="জানতে কল করুন" data-en="Please call to confirm">জানতে কল করুন</span></div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<div class="brands">
+  <div class="wrap">
+    <span class="kicker" data-bn="Authorized Distributor" data-en="Authorized Distributor">Authorized Distributor</span>
+    <h2 data-bn="যেসব ব্র্যান্ডের authorized distributor আমরা" data-en="Brands we are an authorized distributor for">যেসব ব্র্যান্ডের authorized distributor আমরা</h2>
+    <p data-bn="নিচের প্রতিটি ব্র্যান্ডের পণ্য ও স্পেয়ার পার্টসের জন্য আমাদের কাছে enquiry করতে পারেন। নির্দিষ্ট মডেলের availability জানতে কল করুন।" data-en="You can enquire with us for products and spare parts of each brand below. Call to check availability of a specific model.">নিচের প্রতিটি ব্র্যান্ডের পণ্য ও স্পেয়ার পার্টসের জন্য আমাদের কাছে enquiry করতে পারেন। নির্দিষ্ট মডেলের availability জানতে কল করুন।</p>
+    <div class="brand-grid">
+      <div class="brand-tile" data-aos="fade-up"><i class="fa-solid fa-bolt"></i><b>Schneider Electric</b><span data-bn="Low voltage ও automation" data-en="Low voltage &amp; automation">Low voltage ও automation</span></div>
+      <div class="brand-tile" data-aos="fade-up"><i class="fa-solid fa-droplet"></i><b>Zero Discharge Tech</b><span data-bn="ETP, RO ও water treatment" data-en="ETP, RO &amp; water treatment">ETP, RO ও water treatment</span></div>
+      <div class="brand-tile" data-aos="fade-up"><i class="fa-solid fa-shirt"></i><b>Nuvas Dyeing</b><span data-bn="Dyeing ও finishing machinery" data-en="Dyeing &amp; finishing machinery">Dyeing ও finishing machinery</span></div>
+      <div class="brand-tile" data-aos="fade-up"><i class="fa-solid fa-fan"></i><b>JNT Cooling Tower</b><span data-bn="Cooling tower ও spare parts" data-en="Cooling towers &amp; spare parts">Cooling tower ও spare parts</span></div>
+      <div class="brand-tile" data-aos="fade-up"><i class="fa-solid fa-ship"></i><b>Mastervolt Marine</b><span data-bn="Battery charger ও marine power" data-en="Battery chargers &amp; marine power">Battery charger ও marine power</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="পণ্য ও সেবা" data-en="Products &amp; services">পণ্য ও সেবা</span>
+      <h2 data-bn="কারখানার প্রতিটি সেকশনের জন্য পণ্য ও সাপোর্ট" data-en="Products and support for every section of your factory">কারখানার প্রতিটি সেকশনের জন্য পণ্য ও সাপোর্ট</h2>
+      <p data-bn="Electrical ও automation থেকে ETP, dyeing machinery, cooling tower আর electromechanical spare parts — সবকিছু এক ছাদের নিচে।" data-en="From electrical and automation to ETP, dyeing machinery, cooling towers and electromechanical spare parts — everything under one roof.">Electrical ও automation থেকে ETP, dyeing machinery, cooling tower আর electromechanical spare parts — সবকিছু এক ছাদের নিচে।</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-bolt"></i></div>
+        <h3 data-bn="Electrical ও Automation" data-en="Electrical &amp; Automation">Electrical ও Automation</h3>
+        <p class="brand-line">Schneider Electric</p>
+        <p data-bn="Low voltage product ও industrial automation item-এর authorized distribution।" data-en="Authorized distribution of low voltage products and industrial automation items.">Low voltage product ও industrial automation item-এর authorized distribution।</p>
+        <ul>
+          <li>Magnetic Contactor, MCB, MPCB</li>
+          <li>ACB, VCB, Relay</li>
+          <li>PLC, HMI, Inverter</li>
+          <li data-bn="Automation items" data-en="Automation items">Automation items</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Schneider%20Electric%20product%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-droplet"></i></div>
+        <h3 data-bn="ETP ও Water Treatment" data-en="ETP &amp; Water Treatment">ETP ও Water Treatment</h3>
+        <p class="brand-line">Zero Discharge Tech</p>
+        <p data-bn="Effluent treatment ও পানি শোধনের complete plant ও system।" data-en="Complete plants and systems for effluent treatment and water purification.">Effluent treatment ও পানি শোধনের complete plant ও system।</p>
+        <ul>
+          <li>Biological ETP, Chemical ETP</li>
+          <li>Ultra Filtration System</li>
+          <li>Salt Recovery Plant</li>
+          <li>Reverse Osmosis (RO) Plant</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=ETP%20%2F%20RO%20plant%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-shirt"></i></div>
+        <h3 data-bn="Dyeing ও Finishing Machinery" data-en="Dyeing &amp; Finishing Machinery">Dyeing ও Finishing Machinery</h3>
+        <p class="brand-line">Nuvas Dyeing</p>
+        <p data-bn="Textile dyeing ও finishing সেকশনের মেশিনারি সরবরাহ।" data-en="Machinery supply for textile dyeing and finishing sections.">Textile dyeing ও finishing সেকশনের মেশিনারি সরবরাহ।</p>
+        <ul>
+          <li>Fabric Dyeing Machine</li>
+          <li>Textile Finishing Machine</li>
+          <li>Yarn Dyeing Machine</li>
+          <li>Evaporators</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Dyeing%20machinery%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-fan"></i></div>
+        <h3 data-bn="Cooling Tower" data-en="Cooling Towers">Cooling Tower</h3>
+        <p class="brand-line">JNT Cooling Tower</p>
+        <p data-bn="Industrial cooling-এর জন্য tower ও তার spare parts।" data-en="Towers and spare parts for industrial cooling.">Industrial cooling-এর জন্য tower ও তার spare parts।</p>
+        <ul>
+          <li>Round Shape Cooling Tower</li>
+          <li>Box Type Cooling Tower</li>
+          <li>Cooling Tower Spare Parts</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Cooling%20tower%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-car-battery"></i></div>
+        <h3 data-bn="Marine Power ও Charging" data-en="Marine Power &amp; Charging">Marine Power ও Charging</h3>
+        <p class="brand-line">Mastervolt Marine</p>
+        <p data-bn="Battery charging ও marine electrical solution।" data-en="Battery charging and marine electrical solutions.">Battery charging ও marine electrical solution।</p>
+        <ul>
+          <li>Battery Chargers — MASS / ChargeMaster / EasyCharge</li>
+          <li>DC-DC Converters, Charge Regulators</li>
+          <li>Solar Charge Regulators</li>
+          <li>Alternators ও accessories</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Mastervolt%20Marine%20product%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-leaf"></i></div>
+        <h3 data-bn="Energy Saving ও Upgrade Projects" data-en="Energy Saving &amp; Upgrade Projects">Energy Saving ও Upgrade Projects</h3>
+        <p class="brand-line" data-bn="Projects Division" data-en="Projects Division">Projects Division</p>
+        <p data-bn="Machinery upgradation, waste heat recovery ও energy savings project।" data-en="Machinery upgradation, waste heat recovery and energy savings projects.">Machinery upgradation, waste heat recovery ও energy savings project।</p>
+        <ul>
+          <li>Waste Heat Recovery Plant</li>
+          <li>Flue Gas Steam Boiler</li>
+          <li data-bn="Heat loss minimizing projects" data-en="Heat loss minimizing projects">Heat loss minimizing projects</li>
+          <li data-bn="Sewing machine, lighting ও industrial motor-এর energy saving solution" data-en="Energy saving solutions for sewing machines, lighting &amp; industrial motors">Sewing machine, lighting ও industrial motor-এর energy saving solution</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Energy%20saving%20project%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-gears"></i></div>
+        <h3 data-bn="Electromechanical Spare Parts" data-en="Electromechanical Spare Parts">Electromechanical Spare Parts</h3>
+        <p class="brand-line" data-bn="Genuine ও OEM" data-en="Genuine &amp; OEM">Genuine ও OEM</p>
+        <p data-bn="Industrial machinery-র জন্য genuine ও OEM spare parts এবং device-এর নির্ভরযোগ্য উৎস।" data-en="A reliable source for genuine and OEM spare parts and devices for industrial machineries.">Industrial machinery-র জন্য genuine ও OEM spare parts এবং device-এর নির্ভরযোগ্য উৎস।</p>
+        <ul>
+          <li data-bn="Dosing / metering pump ও chemical feed pump" data-en="Dosing/metering pumps &amp; chemical feed pumps">Dosing / metering pump ও chemical feed pump</li>
+          <li data-bn="Boiler, generator, gas dryer, stenter ও gas burner-এর gas line equipment" data-en="Gas line equipment for boilers, generators, gas dryers, stenters &amp; gas burners">Boiler, generator, gas dryer, stenter ও gas burner-এর gas line equipment</li>
+          <li data-bn="Generator, engine ও air compressor-এর filter ও spare parts" data-en="Filters &amp; spare parts for generators, engines &amp; air compressors">Generator, engine ও air compressor-এর filter ও spare parts</li>
+          <li data-bn="Conductivity / pH / ORP / DO / TDS meter" data-en="Conductivity / pH / ORP / DO / TDS meters">Conductivity / pH / ORP / DO / TDS meter</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Spare%20parts%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-fire-flame-curved"></i></div>
+        <h3 data-bn="Gas Train Manufacturing ও Installation" data-en="Gas Train Manufacturing &amp; Installation">Gas Train Manufacturing ও Installation</h3>
+        <p class="brand-line" data-bn="Production · Assembly · Site" data-en="Production · Assembly · Site">Production · Assembly · Site</p>
+        <p data-bn="Gas train তৈরি ও installation — production, assembly, electrical এবং site ও commissioning টিমের সমন্বয়ে।" data-en="Gas train manufacturing and installation — coordinated by production, assembly, electrical and site &amp; commissioning teams.">Gas train তৈরি ও installation — production, assembly, electrical এবং site ও commissioning টিমের সমন্বয়ে।</p>
+        <ul>
+          <li data-bn="Gas train manufacturing" data-en="Gas train manufacturing">Gas train manufacturing</li>
+          <li data-bn="Site installation ও commissioning সাপোর্ট" data-en="Site installation &amp; commissioning support">Site installation ও commissioning সাপোর্ট</li>
+          <li data-bn="Technical training seminar" data-en="Technical training seminars">Technical training seminar</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Gas%20train%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+      <article class="svc" data-aos="fade-up">
+        <div class="ic"><i class="fa-solid fa-compass-drafting"></i></div>
+        <h3 data-bn="Engineering Design ও BOQ" data-en="Engineering Design &amp; BOQ">Engineering Design ও BOQ</h3>
+        <p class="brand-line" data-bn="Technical ও Design" data-en="Technical &amp; Design">Technical ও Design</p>
+        <p data-bn="Industrial machinery ও plant-এর জন্য design drawing থেকে BOQ পর্যন্ত।" data-en="From design drawings to BOQs for industrial machinery and plants.">Industrial machinery ও plant-এর জন্য design drawing থেকে BOQ পর্যন্ত।</p>
+        <ul>
+          <li data-bn="2D layout ও 3D model" data-en="2D layouts &amp; 3D models">2D layout ও 3D model</li>
+          <li>Bill of Quantities (BOQ)</li>
+          <li data-bn="Dyeing-finishing, boiler, chiller, compressor, ETP, RO, ZLD plant" data-en="Dyeing-finishing, boiler, chiller, compressor, ETP, RO, ZLD plants">Dyeing-finishing, boiler, chiller, compressor, ETP, RO, ZLD plant</li>
+        </ul>
+        <p class="ask"><a href="https://wa.me/8801730785050?text=Engineering%20design%20%2F%20BOQ%20somparke%20jante%20chai" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><span data-bn="এই পণ্য সম্পর্কে জানুন" data-en="Enquire about this">এই পণ্য সম্পর্কে জানুন</span></a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOGUE -->
+<section class="catalogue" id="catalogue">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="স্পেয়ার পার্টস ক্যাটালগ" data-en="Spare parts catalogue">স্পেয়ার পার্টস ক্যাটালগ</span>
+      <h2 data-bn="যেসব স্পেয়ার পার্টসের জন্য enquiry করতে পারেন" data-en="Spare parts you can enquire about">যেসব স্পেয়ার পার্টসের জন্য enquiry করতে পারেন</h2>
+      <p data-bn="Dyeing ও finishing machinery, boiler, compressor ও ETP system-এর electromechanical component ও spare parts।" data-en="Electromechanical components and spare parts for dyeing and finishing machinery, boilers, compressors and ETP systems.">Dyeing ও finishing machinery, boiler, compressor ও ETP system-এর electromechanical component ও spare parts।</p>
+    </div>
+    <div class="chip-grid" data-aos="fade-up">
+      <span class="chip"><i class="fa-solid fa-bolt"></i>Magnetic Contactor</span>
+      <span class="chip"><i class="fa-solid fa-bolt"></i>MCB · MPCB · ACB · VCB</span>
+      <span class="chip"><i class="fa-solid fa-microchip"></i>PLC · HMI · Inverter</span>
+      <span class="chip"><i class="fa-solid fa-microchip"></i>Digital &amp; Analogue Modules</span>
+      <span class="chip"><i class="fa-solid fa-toggle-on"></i>Relay · Soft Starter · Controller</span>
+      <span class="chip"><i class="fa-solid fa-faucet-drip"></i>Dosing / Metering Pumps</span>
+      <span class="chip"><i class="fa-solid fa-faucet-drip"></i>Chemical Feed Pumps</span>
+      <span class="chip"><i class="fa-solid fa-fire"></i>Gas Line Equipment</span>
+      <span class="chip"><i class="fa-solid fa-fire"></i>Gas Burner Parts</span>
+      <span class="chip"><i class="fa-solid fa-filter"></i>Air Filter · Lube Oil Filter</span>
+      <span class="chip"><i class="fa-solid fa-filter"></i>Hydraulic Filter · Air-Oil Separator</span>
+      <span class="chip"><i class="fa-solid fa-gauge"></i>Conductivity / pH / ORP Meter</span>
+      <span class="chip"><i class="fa-solid fa-gauge"></i>Dissolved Oxygen / TDS Meter</span>
+      <span class="chip"><i class="fa-solid fa-wind"></i>Air Blower · Disc &amp; Porous Diffuser</span>
+      <span class="chip"><i class="fa-solid fa-fan"></i>Cooling Tower Spare Parts</span>
+      <span class="chip"><i class="fa-solid fa-car-battery"></i>Battery Chargers · Alternators</span>
+      <span class="chip"><i class="fa-solid fa-gears"></i>Generator &amp; Engine Spares</span>
+      <span class="chip"><i class="fa-solid fa-gears"></i>Air Compressor Spares</span>
+    </div>
+    <div class="note" data-aos="fade-up">
+      <i class="fa-solid fa-circle-info"></i><span data-bn="আপনার প্রয়োজনীয় পার্টসের মডেল নম্বর, মেশিনের নাম বা ছবি WhatsApp-এ পাঠান — availability যাচাই করে আমরা জানিয়ে দেবো। তালিকায় না থাকলেও জিজ্ঞাসা করুন, জানতে কল করুন: 01730-785050" data-en="Send the part's model number, machine name or a photo on WhatsApp — we will check availability and reply. Even if it is not listed, ask us. Call: 01730-785050">আপনার প্রয়োজনীয় পার্টসের মডেল নম্বর, মেশিনের নাম বা ছবি WhatsApp-এ পাঠান — availability যাচাই করে আমরা জানিয়ে দেবো। তালিকায় না থাকলেও জিজ্ঞাসা করুন, জানতে কল করুন: 01730-785050</span>
+    </div>
+  </div>
+</section>
+
+<!-- VISUAL SLIDES -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="কাজের ক্ষেত্র" data-en="Areas of work">কাজের ক্ষেত্র</span>
+      <h2 data-bn="যে সেকশনগুলোতে আমরা কাজ করি" data-en="The sections we work in">যে সেকশনগুলোতে আমরা কাজ করি</h2>
+    </div>
+    <div class="swiper" data-aos="fade-up">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="slide-art sa1"><div><i class="fa-solid fa-bolt"></i><h3 data-bn="Electrical ও Automation" data-en="Electrical &amp; Automation">Electrical ও Automation</h3><p data-bn="Schneider Electric low voltage, PLC, HMI, inverter ও automation item" data-en="Schneider Electric low voltage, PLC, HMI, inverters &amp; automation items">Schneider Electric low voltage, PLC, HMI, inverter ও automation item</p></div></div></div>
+        <div class="swiper-slide"><div class="slide-art sa2"><div><i class="fa-solid fa-droplet"></i><h3 data-bn="ETP, RO ও Water Treatment" data-en="ETP, RO &amp; Water Treatment">ETP, RO ও Water Treatment</h3><p data-bn="Biological ও chemical ETP, ultra filtration, salt recovery ও RO plant" data-en="Biological &amp; chemical ETP, ultra filtration, salt recovery &amp; RO plants">Biological ও chemical ETP, ultra filtration, salt recovery ও RO plant</p></div></div></div>
+        <div class="swiper-slide"><div class="slide-art sa3"><div><i class="fa-solid fa-shirt"></i><h3 data-bn="Dyeing ও Finishing" data-en="Dyeing &amp; Finishing">Dyeing ও Finishing</h3><p data-bn="Fabric ও yarn dyeing machine, finishing machine ও evaporator" data-en="Fabric &amp; yarn dyeing machines, finishing machines &amp; evaporators">Fabric ও yarn dyeing machine, finishing machine ও evaporator</p></div></div></div>
+        <div class="swiper-slide"><div class="slide-art sa4"><div><i class="fa-solid fa-fan"></i><h3 data-bn="Cooling Tower" data-en="Cooling Towers">Cooling Tower</h3><p data-bn="Round shape ও box type cooling tower এবং spare parts" data-en="Round shape &amp; box type cooling towers and spare parts">Round shape ও box type cooling tower এবং spare parts</p></div></div></div>
+        <div class="swiper-slide"><div class="slide-art sa5"><div><i class="fa-solid fa-leaf"></i><h3 data-bn="Energy Saving Projects" data-en="Energy Saving Projects">Energy Saving Projects</h3><p data-bn="Waste heat recovery, flue gas steam boiler ও machinery upgradation" data-en="Waste heat recovery, flue gas steam boilers &amp; machinery upgradation">Waste heat recovery, flue gas steam boiler ও machinery upgradation</p></div></div></div>
+        <div class="swiper-slide"><div class="slide-art sa6"><div><i class="fa-solid fa-fire-flame-curved"></i><h3 data-bn="Gas Train ও Boiler সেকশন" data-en="Gas Train &amp; Boiler Section">Gas Train ও Boiler সেকশন</h3><p data-bn="Gas train manufacturing, installation ও gas line equipment" data-en="Gas train manufacturing, installation &amp; gas line equipment">Gas train manufacturing, installation ও gas line equipment</p></div></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONES -->
+<section id="zones" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="কাজের এলাকা" data-en="Coverage areas">কাজের এলাকা</span>
+      <h2 data-bn="৯টি বিজনেস জোনে আমাদের কার্যক্রম" data-en="Our operations across 9 business zones">৯টি বিজনেস জোনে আমাদের কার্যক্রম</h2>
+      <p data-bn="সাভার অফিস থেকে দেশের প্রধান শিল্প এলাকাগুলোতে আমরা সেবা পৌঁছে দিই।" data-en="From our Savar office we serve the country's major industrial areas.">সাভার অফিস থেকে দেশের প্রধান শিল্প এলাকাগুলোতে আমরা সেবা পৌঁছে দিই।</p>
+    </div>
+    <div class="zone-grid">
+      <div class="zone" data-aos="fade-up"><span class="num">57</span><div><b>Savar – Ashulia – Manikganj</b><span data-bn="Zone 57 · হেড অফিস এলাকা" data-en="Zone 57 · Head office area">Zone 57 · হেড অফিস এলাকা</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">58</span><div><b>Tangail – Chandra – Konabari</b><span>Zone 58</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">59</span><div><b>Gazipur – Abdullahpur</b><span>Zone 59</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">60</span><div><b>Mymensingh – Bhaluka</b><span>Zone 60</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">61</span><div><b>Narayanganj – Fatullah</b><span>Zone 61</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">62</span><div><b>Narayanganj – Adamjee</b><span>Zone 62</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">63</span><div><b>Narayanganj – Bhulta</b><span>Zone 63</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">64</span><div><b>Chattogram – Nasirabad</b><span>Zone 64</span></div></div>
+      <div class="zone" data-aos="fade-up"><span class="num">65</span><div><b>Chattogram – EPZ</b><span>Zone 65</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="কেন Unitechnique" data-en="Why Unitechnique">কেন Unitechnique</span>
+      <h2 data-bn="Safety, Security, Quality, Testing, Error Prevention" data-en="Safety, Security, Quality, Testing, Error Prevention">Safety, Security, Quality, Testing, Error Prevention</h2>
+      <p data-bn="এই পাঁচটি মূলনীতিই আমাদের প্রতিটি কাজের ভিত্তি — gas train training seminar থেকে শুরু করে প্রতিটি delivery পর্যন্ত।" data-en="These five core values are the foundation of everything we do — from gas train training seminars to every delivery.">এই পাঁচটি মূলনীতিই আমাদের প্রতিটি কাজের ভিত্তি — gas train training seminar থেকে শুরু করে প্রতিটি delivery পর্যন্ত।</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up"><i class="fa-solid fa-award"></i><h3 data-bn="Authorized distributor" data-en="Authorized distributor">Authorized distributor</h3><p data-bn="Schneider Electric, Zero Discharge Tech, Nuvas, JNT ও Mastervolt Marine-এর authorized distribution — পণ্যের উৎস নিয়ে নিশ্চিন্ত থাকুন।" data-en="Authorized distribution for Schneider Electric, Zero Discharge Tech, Nuvas, JNT and Mastervolt Marine — be confident about the source of your products.">Schneider Electric, Zero Discharge Tech, Nuvas, JNT ও Mastervolt Marine-এর authorized distribution — পণ্যের উৎস নিয়ে নিশ্চিন্ত থাকুন।</p></div>
+      <div class="why-card" data-aos="fade-up"><i class="fa-solid fa-gears"></i><h3 data-bn="Genuine ও OEM পার্টস" data-en="Genuine &amp; OEM parts">Genuine ও OEM পার্টস</h3><p data-bn="Industrial machinery-র জন্য genuine ও OEM spare parts এবং device-এর নির্ভরযোগ্য উৎস হিসেবেই আমাদের পরিচিতি।" data-en="We are known as a reliable source for genuine and OEM spare parts and devices for industrial machineries.">Industrial machinery-র জন্য genuine ও OEM spare parts এবং device-এর নির্ভরযোগ্য উৎস হিসেবেই আমাদের পরিচিতি।</p></div>
+      <div class="why-card" data-aos="fade-up"><i class="fa-solid fa-users-gear"></i><h3 data-bn="নিজস্ব engineering টিম" data-en="In-house engineering team">নিজস্ব engineering টিম</h3><p data-bn="Production, assembly, electrical এবং site ও commissioning — প্রতিটি ধাপে নিজস্ব টিমের তত্ত্বাবধান ও training।" data-en="Production, assembly, electrical and site &amp; commissioning — supervised and trained by our own teams at every step.">Production, assembly, electrical এবং site ও commissioning — প্রতিটি ধাপে নিজস্ব টিমের তত্ত্বাবধান ও training।</p></div>
+      <div class="why-card" data-aos="fade-up"><i class="fa-solid fa-shirt"></i><h3 data-bn="Textile শিল্পে বিশেষজ্ঞতা" data-en="Textile industry expertise">Textile শিল্পে বিশেষজ্ঞতা</h3><p data-bn="Knitting, dyeing, finishing ও garments — knit composite textile-এর প্রতিটি সেকশনের মেশিনারি ও পার্টস সম্পর্কে গভীর ধারণা।" data-en="Knitting, dyeing, finishing and garments — deep knowledge of machinery and parts for every section of knit composite textiles.">Knitting, dyeing, finishing ও garments — knit composite textile-এর প্রতিটি সেকশনের মেশিনারি ও পার্টস সম্পর্কে গভীর ধারণা।</p></div>
+      <div class="why-card" data-aos="fade-up"><i class="fa-solid fa-map-location-dot"></i><h3 data-bn="৯ জোনে coverage" data-en="Coverage in 9 zones">৯ জোনে coverage</h3><p data-bn="সাভার-আশুলিয়া থেকে গাজীপুর, নারায়ণগঞ্জ ও চট্টগ্রাম EPZ পর্যন্ত — শিল্প এলাকা যেখানেই হোক, আমরা পৌঁছে যাই।" data-en="From Savar-Ashulia to Gazipur, Narayanganj and Chattogram EPZ — wherever the industrial area, we reach it.">সাভার-আশুলিয়া থেকে গাজীপুর, নারায়ণগঞ্জ ও চট্টগ্রাম EPZ পর্যন্ত — শিল্প এলাকা যেখানেই হোক, আমরা পৌঁছে যাই।</p></div>
+      <div class="why-card" data-aos="fade-up"><i class="fa-solid fa-leaf"></i><h3 data-bn="Energy saving ফোকাস" data-en="Energy saving focus">Energy saving ফোকাস</h3><p data-bn="Waste heat recovery ও energy savings project-এর মাধ্যমে কারখানার খরচ কমানোতেও আমরা পাশে আছি।" data-en="Through waste heat recovery and energy savings projects, we also help reduce your factory's operating costs.">Waste heat recovery ও energy savings project-এর মাধ্যমে কারখানার খরচ কমানোতেও আমরা পাশে আছি।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section id="enquiry">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="কীভাবে enquiry করবেন" data-en="How to enquire">কীভাবে enquiry করবেন</span>
+      <h2 data-bn="মাত্র ৪ ধাপে আপনার প্রয়োজন জানান" data-en="Tell us your requirement in 4 simple steps">মাত্র ৪ ধাপে আপনার প্রয়োজন জানান</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-aos="fade-up"><div class="n">01</div><h3 data-bn="প্রয়োজন ঠিক করুন" data-en="Identify your need">প্রয়োজন ঠিক করুন</h3><p data-bn="কোন মেশিন, পার্টস বা plant দরকার — মডেল নম্বর ও স্পেসিফিকেশন গুছিয়ে রাখুন।" data-en="Note which machine, part or plant you need, with model number and specification.">কোন মেশিন, পার্টস বা plant দরকার — মডেল নম্বর ও স্পেসিফিকেশন গুছিয়ে রাখুন।</p></div>
+      <div class="step" data-aos="fade-up"><div class="n">02</div><h3 data-bn="কল বা WhatsApp করুন" data-en="Call or WhatsApp">কল বা WhatsApp করুন</h3><p data-bn="01730-785050 নম্বরে কল করুন, অথবা নিচের ফর্মটি পূরণ করে WhatsApp-এ পাঠান। ছবি থাকলে সেটাও পাঠাতে পারেন।" data-en="Call 01730-785050, or fill in the form below to send via WhatsApp. You can also send a photo.">01730-785050 নম্বরে কল করুন, অথবা নিচের ফর্মটি পূরণ করে WhatsApp-এ পাঠান। ছবি থাকলে সেটাও পাঠাতে পারেন।</p></div>
+      <div class="step" data-aos="fade-up"><div class="n">03</div><h3 data-bn="যাচাই ও পরামর্শ" data-en="Verification &amp; advice">যাচাই ও পরামর্শ</h3><p data-bn="আমাদের টিম availability ও সঠিক specification যাচাই করে আপনাকে জানিয়ে দেবে।" data-en="Our team will verify availability and the correct specification and get back to you.">আমাদের টিম availability ও সঠিক specification যাচাই করে আপনাকে জানিয়ে দেবে।</p></div>
+      <div class="step" data-aos="fade-up"><div class="n">04</div><h3 data-bn="সরবরাহ ও সাপোর্ট" data-en="Supply &amp; support">সরবরাহ ও সাপোর্ট</h3><p data-bn="সব ঠিক থাকলে সরবরাহের ব্যবস্থা হবে। Project-এর ক্ষেত্রে design, BOQ ও commissioning সাপোর্টও পাবেন।" data-en="Once confirmed, supply will be arranged. For projects, design, BOQ and commissioning support are also available.">সব ঠিক থাকলে সরবরাহের ব্যবস্থা হবে। Project-এর ক্ষেত্রে design, BOQ ও commissioning সাপোর্টও পাবেন।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="সাধারণ প্রশ্ন" data-en="FAQ">সাধারণ প্রশ্ন</span>
+      <h2 data-bn="যা জানতে চান" data-en="Questions you may have">যা জানতে চান</h2>
+    </div>
+    <details data-aos="fade-up"><summary data-bn="আপনারা কী ধরনের প্রতিষ্ঠান?" data-en="What kind of company are you?">আপনারা কী ধরনের প্রতিষ্ঠান?</summary><p data-bn="Unitechnique Bangladesh একটি engineering works প্রতিষ্ঠান এবং industrial machinery, electrical equipment, automation products ও electromechanical spare parts-এর importer, exporter ও supplier।" data-en="Unitechnique Bangladesh is an engineering works company and an importer, exporter and supplier of industrial machinery, electrical equipment, automation products and electromechanical spare parts.">Unitechnique Bangladesh একটি engineering works প্রতিষ্ঠান এবং industrial machinery, electrical equipment, automation products ও electromechanical spare parts-এর importer, exporter ও supplier।</p></details>
+    <details data-aos="fade-up"><summary data-bn="কোন কোন ব্র্যান্ডের পণ্য পাওয়া যায়?" data-en="Which brands do you carry?">কোন কোন ব্র্যান্ডের পণ্য পাওয়া যায়?</summary><p data-bn="আমরা Schneider Electric, Zero Discharge Tech, Nuvas Dyeing, JNT Cooling Tower ও Mastervolt Marine-এর authorized distributor। নির্দিষ্ট মডেলের জন্য কল করে জেনে নিন।" data-en="We are an authorized distributor for Schneider Electric, Zero Discharge Tech, Nuvas Dyeing, JNT Cooling Tower and Mastervolt Marine. Call to check a specific model.">আমরা Schneider Electric, Zero Discharge Tech, Nuvas Dyeing, JNT Cooling Tower ও Mastervolt Marine-এর authorized distributor। নির্দিষ্ট মডেলের জন্য কল করে জেনে নিন।</p></details>
+    <details data-aos="fade-up"><summary data-bn="স্পেয়ার পার্টসের মডেল জানা না থাকলে কী করবো?" data-en="What if I don't know the spare part model?">স্পেয়ার পার্টসের মডেল জানা না থাকলে কী করবো?</summary><p data-bn="মেশিনের নাম ও পার্টসের ছবি WhatsApp-এ (01730-785050) পাঠান। আমাদের টিম যাচাই করে সঠিক পার্টসটি শনাক্ত করতে সাহায্য করবে।" data-en="Send the machine name and a photo of the part on WhatsApp (01730-785050). Our team will help identify the correct part.">মেশিনের নাম ও পার্টসের ছবি WhatsApp-এ (01730-785050) পাঠান। আমাদের টিম যাচাই করে সঠিক পার্টসটি শনাক্ত করতে সাহায্য করবে।</p></details>
+    <details data-aos="fade-up"><summary data-bn="কোন এলাকায় সেবা পাওয়া যায়?" data-en="Which areas do you serve?">কোন এলাকায় সেবা পাওয়া যায়?</summary><p data-bn="সাভার-আশুলিয়া-মানিকগঞ্জ, টাঙ্গাইল-চন্দ্রা-কোনাবাড়ি, গাজীপুর-আব্দুল্লাহপুর, ময়মনসিংহ-ভালুকা, নারায়ণগঞ্জ (ফতুল্লা, আদমজী, ভুলতা) ও চট্টগ্রাম (নাসিরাবাদ, EPZ) — মোট ৯টি বিজনেস জোনে।" data-en="Savar-Ashulia-Manikganj, Tangail-Chandra-Konabari, Gazipur-Abdullahpur, Mymensingh-Bhaluka, Narayanganj (Fatullah, Adamjee, Bhulta) and Chattogram (Nasirabad, EPZ) — 9 business zones in total.">সাভার-আশুলিয়া-মানিকগঞ্জ, টাঙ্গাইল-চন্দ্রা-কোনাবাড়ি, গাজীপুর-আব্দুল্লাহপুর, ময়মনসিংহ-ভালুকা, নারায়ণগঞ্জ (ফতুল্লা, আদমজী, ভুলতা) ও চট্টগ্রাম (নাসিরাবাদ, EPZ) — মোট ৯টি বিজনেস জোনে।</p></details>
+    <details data-aos="fade-up"><summary data-bn="ETP / RO plant-এর project করা যায় কি?" data-en="Can you handle ETP / RO plant projects?">ETP / RO plant-এর project করা যায় কি?</summary><p data-bn="হ্যাঁ, Zero Discharge Tech-এর biological ও chemical ETP, ultra filtration, salt recovery ও RO plant নিয়ে আমরা কাজ করি। Design drawing ও BOQ-এর জন্যও enquiry করতে পারেন।" data-en="Yes, we work with Zero Discharge Tech biological and chemical ETP, ultra filtration, salt recovery and RO plants. You can also enquire about design drawings and BOQs.">হ্যাঁ, Zero Discharge Tech-এর biological ও chemical ETP, ultra filtration, salt recovery ও RO plant নিয়ে আমরা কাজ করি। Design drawing ও BOQ-এর জন্যও enquiry করতে পারেন।</p></details>
+    <details data-aos="fade-up"><summary data-bn="অফিস কোথায়, কীভাবে যোগাযোগ করবো?" data-en="Where is your office and how do I contact you?">অফিস কোথায়, কীভাবে যোগাযোগ করবো?</summary><p data-bn="অফিস: D91, তালবাগ, সাভার, ঢাকা-১৩৪০। ফোন/WhatsApp: 01730-785050, ইমেইল: info@unitechnique.com। অফিস সময় জানতে কল করুন।" data-en="Office: D91, Talbagh, Savar, Dhaka-1340. Phone/WhatsApp: 01730-785050, Email: info@unitechnique.com. Please call to confirm office hours.">অফিস: D91, তালবাগ, সাভার, ঢাকা-১৩৪০। ফোন/WhatsApp: 01730-785050, ইমেইল: info@unitechnique.com। অফিস সময় জানতে কল করুন।</p></details>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="wrap cta-in">
+    <div>
+      <h2 data-bn="কারখানার কোনো পার্টস বা মেশিন দরকার?" data-en="Need a part or machine for your factory?">কারখানার কোনো পার্টস বা মেশিন দরকার?</h2>
+      <p data-bn="মডেল নম্বরসহ এখনই কল বা WhatsApp করুন — যাচাই করে জানিয়ে দেবো।" data-en="Call or WhatsApp now with the model number — we will verify and reply.">মডেল নম্বরসহ এখনই কল বা WhatsApp করুন — যাচাই করে জানিয়ে দেবো।</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-white" href="tel:+8801730785050"><i class="fa-solid fa-phone"></i>01730-785050</a>
+      <a class="btn btn-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head" data-aos="fade-up">
+      <span class="kicker" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</span>
+      <h2 data-bn="আমাদের অফিসে আসুন বা মেসেজ পাঠান" data-en="Visit our office or send a message">আমাদের অফিসে আসুন বা মেসেজ পাঠান</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card" data-aos="fade-up">
+        <h3 data-bn="যোগাযোগের তথ্য" data-en="Contact information">যোগাযোগের তথ্য</h3>
+        <div class="fact-row"><i class="fa-solid fa-location-dot"></i><div><b data-bn="ঠিকানা" data-en="Address">ঠিকানা</b><span data-bn="D91, তালবাগ, সাভার, ঢাকা-১৩৪০, বাংলাদেশ" data-en="D91, Talbagh, Savar, Dhaka-1340, Bangladesh">D91, তালবাগ, সাভার, ঢাকা-১৩৪০, বাংলাদেশ</span></div></div>
+        <div class="fact-row"><i class="fa-solid fa-phone"></i><div><b data-bn="ফোন / WhatsApp" data-en="Phone / WhatsApp">ফোন / WhatsApp</b><a href="tel:+8801730785050">+880 1730-785050</a></div></div>
+        <div class="fact-row"><i class="fa-solid fa-envelope"></i><div><b data-bn="ইমেইল" data-en="Email">ইমেইল</b><a href="mailto:info@unitechnique.com">info@unitechnique.com</a></div></div>
+        <div class="fact-row"><i class="fa-solid fa-globe"></i><div><b data-bn="ওয়েবসাইট" data-en="Website">ওয়েবসাইট</b><span>www.unitechnique.com</span></div></div>
+        <div class="fact-row"><i class="fa-solid fa-clock"></i><div><b data-bn="অফিস সময়" data-en="Office hours">অফিস সময়</b><span data-bn="জানতে কল করুন" data-en="Please call to confirm">জানতে কল করুন</span></div></div>
+        <iframe class="map-frame" title="Unitechnique Bangladesh location map" loading="lazy" src="https://www.google.com/maps?q=Unitechnique+Bangladesh,+D91+Talbagh,+Savar,+Dhaka-1340&output=embed"></iframe>
+      </div>
+      <div class="contact-card" data-aos="fade-up">
+        <h3 data-bn="Enquiry ফর্ম — WhatsApp-এ পাঠান" data-en="Enquiry form — send via WhatsApp">Enquiry ফর্ম — WhatsApp-এ পাঠান</h3>
+        <form class="enquiry" id="enquiry-form">
+          <div>
+            <label for="f-name" data-bn="আপনার নাম" data-en="Your name">আপনার নাম</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="নাম লিখুন">
+          </div>
+          <div>
+            <label for="f-company" data-bn="প্রতিষ্ঠান / কারখানার নাম" data-en="Company / factory name">প্রতিষ্ঠান / কারখানার নাম</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" placeholder="কারখানার নাম">
+          </div>
+          <div>
+            <label for="f-topic" data-bn="কী সম্পর্কে জানতে চান?" data-en="What is your enquiry about?">কী সম্পর্কে জানতে চান?</label>
+            <select id="f-topic" name="topic">
+              <option>Schneider Electric / Automation</option>
+              <option>ETP / RO / Water Treatment</option>
+              <option>Dyeing &amp; Finishing Machinery</option>
+              <option>Cooling Tower</option>
+              <option>Mastervolt Marine</option>
+              <option>Electromechanical Spare Parts</option>
+              <option>Gas Train / Boiler Section</option>
+              <option>Energy Saving Project</option>
+              <option>Engineering Design / BOQ</option>
+              <option data-bn="অন্যান্য" data-en="Other">অন্যান্য</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-msg" data-bn="বিস্তারিত (মডেল নম্বর / স্পেসিফিকেশন)" data-en="Details (model number / specification)">বিস্তারিত (মডেল নম্বর / স্পেসিফিকেশন)</label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="মডেল নম্বর, মেশিনের নাম, পরিমাণ ইত্যাদি লিখুন"></textarea>
+          </div>
+          <button class="btn btn-wa" type="submit"><i class="fa-brands fa-whatsapp"></i><span data-bn="WhatsApp-এ পাঠান" data-en="Send via WhatsApp">WhatsApp-এ পাঠান</span></button>
+          <p style="color:var(--muted);font-size:15px" data-bn="বাটনে চাপ দিলে WhatsApp খুলবে এবং আপনার লেখা তথ্য মেসেজ আকারে সাজানো থাকবে — শুধু Send চাপলেই হবে।" data-en="Tapping the button opens WhatsApp with your details pre-filled as a message — just press Send.">বাটনে চাপ দিলে WhatsApp খুলবে এবং আপনার লেখা তথ্য মেসেজ আকারে সাজানো থাকবে — শুধু Send চাপলেই হবে।</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
-<footer>Unitechnique Bangladesh · Talbagh, Savar, Dhaka · 01730785050</footer>
-<a class="float-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener">WhatsApp</a>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="logo.jpg" alt="Unitechnique Bangladesh logo">
+        <h3>Unitechnique Bangladesh</h3>
+        <p data-bn="Engineering Works &amp; Importer, Exporter, Supplier — industrial machinery, electrical equipment, automation products ও electromechanical spare parts।" data-en="Engineering Works &amp; Importer, Exporter, Supplier — industrial machinery, electrical equipment, automation products and electromechanical spare parts.">Engineering Works &amp; Importer, Exporter, Supplier — industrial machinery, electrical equipment, automation products ও electromechanical spare parts।</p>
+      </div>
+      <div>
+        <h3 data-bn="দ্রুত লিংক" data-en="Quick links">দ্রুত লিংক</h3>
+        <ul class="foot-links">
+          <li><a href="#about" data-bn="আমাদের সম্পর্কে" data-en="About">আমাদের সম্পর্কে</a></li>
+          <li><a href="#services" data-bn="পণ্য ও সেবা" data-en="Products &amp; Services">পণ্য ও সেবা</a></li>
+          <li><a href="#catalogue" data-bn="স্পেয়ার পার্টস ক্যাটালগ" data-en="Spare parts catalogue">স্পেয়ার পার্টস ক্যাটালগ</a></li>
+          <li><a href="#zones" data-bn="কাজের এলাকা" data-en="Coverage areas">কাজের এলাকা</a></li>
+          <li><a href="#enquiry" data-bn="কীভাবে enquiry করবেন" data-en="How to enquire">কীভাবে enquiry করবেন</a></li>
+          <li><a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</h3>
+        <ul class="foot-links">
+          <li><i class="fa-solid fa-location-dot"></i> <span data-bn="D91, তালবাগ, সাভার, ঢাকা-১৩৪০" data-en="D91, Talbagh, Savar, Dhaka-1340">D91, তালবাগ, সাভার, ঢাকা-১৩৪০</span></li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+8801730785050">+880 1730-785050</a></li>
+          <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/8801730785050" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@unitechnique.com">info@unitechnique.com</a></li>
+          <li><i class="fa-solid fa-globe"></i> www.unitechnique.com</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Unitechnique Bangladesh · <span data-bn="Safety · Security · Quality · Testing · Error Prevention" data-en="Safety · Security · Quality · Testing · Error Prevention">Safety · Security · Quality · Testing · Error Prevention</span></p>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<div class="mobile-bar">
+  <a class="mb-call" href="tel:+8801730785050"><i class="fa-solid fa-phone"></i><span data-bn="কল করুন" data-en="Call now">কল করুন</span></a>
+  <a class="mb-wa" href="https://wa.me/8801730785050" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
-let en=false;
-function toggleLang(){en=!en;document.querySelectorAll('[data-bn]').forEach(e=>e.hidden=en);document.querySelectorAll('[data-en]').forEach(e=>e.hidden=!en);document.getElementById('langBtn').textContent=en?'বাংলা':'English';document.documentElement.lang=en?'en':'bn';}
-</script></body></html>
+(function(){
+  "use strict";
+  var btnBn=document.getElementById("btn-bn"),btnEn=document.getElementById("btn-en");
+  function setLang(lang){
+    document.documentElement.lang=lang;
+    btnBn.setAttribute("aria-pressed",lang==="bn"?"true":"false");
+    btnEn.setAttribute("aria-pressed",lang==="en"?"true":"false");
+    document.querySelectorAll("[data-bn]").forEach(function(el){
+      var txt=el.getAttribute(lang==="bn"?"data-bn":"data-en");
+      if(txt!==null) el.innerHTML=txt;
+    });
+    try{localStorage.setItem("unitechnique-lang",lang);}catch(e){}
+  }
+  btnBn.addEventListener("click",function(){setLang("bn");});
+  btnEn.addEventListener("click",function(){setLang("en");});
+  try{
+    var saved=localStorage.getItem("unitechnique-lang");
+    if(saved==="en") setLang("en");
+  }catch(e){}
+
+  if(window.AOS){AOS.init({duration:650,once:true,offset:60});}
+  if(window.Swiper){
+    new Swiper(".swiper",{
+      loop:true,
+      autoplay:{delay:3600,disableOnInteraction:false},
+      pagination:{el:".swiper-pagination",clickable:true},
+      navigation:{nextEl:".swiper-button-next",prevEl:".swiper-button-prev"}
+    });
+  }
+  document.getElementById("year").textContent=new Date().getFullYear();
+
+  document.getElementById("enquiry-form").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var name=document.getElementById("f-name").value.trim();
+    var company=document.getElementById("f-company").value.trim();
+    var topic=document.getElementById("f-topic").value;
+    var msg=document.getElementById("f-msg").value.trim();
+    var lines=["আসসালামু আলাইকুম, Unitechnique Bangladesh-এর ওয়েবসাইট থেকে enquiry করছি।"];
+    if(name) lines.push("নাম: "+name);
+    if(company) lines.push("প্রতিষ্ঠান: "+company);
+    lines.push("বিষয়: "+topic);
+    if(msg) lines.push("বিস্তারিত: "+msg);
+    window.open("https://wa.me/8801730785050?text="+encodeURIComponent(lines.join("\n")),"_blank");
+  });
+})();
+</script>
+</body>
+</html>
