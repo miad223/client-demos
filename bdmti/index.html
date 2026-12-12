@@ -372,4 +372,5 @@ function sendWA(num,formId){const f=document.getElementById(formId);const g=n=>f
  const lines=[g('intro'),g('name')&&('নাম: '+g('name')),g('phone')&&('মোবাইল: '+g('phone')),g('course')&&('আগ্রহ: '+g('course')),g('msg')&&('বার্তা: '+g('msg'))].filter(Boolean);
  window.open('https://wa.me/'+num+'?text='+encodeURIComponent(lines.join('\n')),'_blank');}
 </script>
+<script src="../_shared/demo-popup.js" data-lang="bn"></script>
 </body></html>
