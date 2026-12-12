@@ -342,5 +342,6 @@ $('#waForm').addEventListener('submit',e=>{e.preventDefault();
  const lines=['আসসালামু আলাইকুম, এবিসি ডায়াগনস্টিক সেন্টারে টেস্ট / সিরিয়ালের তথ্যের জন্য লিখছি।','নাম / Name: '+v('fName'),'মোবাইল / Mobile: '+v('fPhone'),'সেবা / Service: '+v('fService'),'পছন্দের তারিখ / Preferred date: '+(v('fDate')||'-'),'বিস্তারিত / Details: '+(v('fMsg')||'-')];
  open('https://wa.me/8801778865033?text='+encodeURIComponent(lines.join('\n')),'_blank');});
 </script>
+<script src="../_shared/demo-popup.js" data-lang="bn"></script>
 </body>
 </html>

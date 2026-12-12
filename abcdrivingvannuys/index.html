@@ -186,5 +186,6 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('abcForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
 const lines=['Hello ABC Driving School, I would like to ask about driving lessons.','Name: '+(f.get('name')||''),'Service: '+(f.get('service')||''),'Preferred day: '+(f.get('day')||''),'Pickup / notes: '+(f.get('msg')||'-')];
 window.open('https://wa.me/18186428014?text='+encodeURIComponent(lines.join('\n')),'_blank');});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
 

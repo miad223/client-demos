@@ -179,5 +179,6 @@ document.getElementById('a1Form').addEventListener('submit',e=>{e.preventDefault
 const lines=['Hello A1 The Pros Driving School, I would like to book a driving lesson.','Name: '+(f.get('name')||''),'Lesson: '+(f.get('service')||''),'Preferred day: '+(f.get('day')||'-'),'Preferred date: '+(f.get('date')||'-')];
 if(f.get('msg'))lines.push('Note: '+f.get('msg'));
 window.open('https://wa.me/12672512686?text='+encodeURIComponent(lines.join('\n')),'_blank');});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
 
