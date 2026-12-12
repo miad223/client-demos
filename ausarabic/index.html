@@ -132,4 +132,5 @@ document.querySelectorAll('.gallery img').forEach(im=>im.onclick=()=>{lb.querySe
 lb.onclick=()=>lb.classList.remove('open');
 const tt=document.createElement('button');tt.className='totop';tt.textContent='↑';tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});document.body.appendChild(tt);
 </script><style>.a11y{position:fixed;left:16px;bottom:152px;z-index:70;display:flex;flex-direction:column;gap:8px}.a11y button{width:48px;height:48px;border-radius:50%;border:1px solid #dbe4ec;background:#fff;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.16)}body.big{font-size:18px}body.contrast{filter:contrast(1.18)}</style>
-    <div class="a11y"><button aria-label="Larger text" onclick="document.body.classList.toggle('big')">A+</button><button aria-label="High contrast" onclick="document.body.classList.toggle('contrast')">◐</button></div></body></html>
+    <div class="a11y"><button aria-label="Larger text" onclick="document.body.classList.toggle('big')">A+</button><button aria-label="High contrast" onclick="document.body.classList.toggle('contrast')">◐</button></div><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
