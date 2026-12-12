@@ -210,4 +210,5 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
 function sendWA(ev){ev.preventDefault();const f=ev.target;const v=n=>encodeURIComponent((f.elements[n]?.value||'').trim());
 const msg=`আসসালামু আলাইকুম, আমি ${decodeURIComponent(v('name'))}।%0Aবিষয়: ${v('topic')}%0Aমোবাইল: ${v('phone')}%0Aবিস্তারিত: ${v('msg')}`;
 window.open(`https://wa.me/8801641161689?text=${msg}`,'_blank');return false}
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="bn"></script>
+</body></html>

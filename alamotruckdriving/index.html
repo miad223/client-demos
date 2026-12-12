@@ -183,5 +183,6 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.getElementById('alamoForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
 const lines=['Hello Alamo Truck Driving School, I would like to ask about CDL training.','Name: '+(f.get('name')||''),'Program: '+(f.get('service')||''),'Preferred day: '+(f.get('day')||''),'Notes: '+(f.get('msg')||'-')];
 window.open('https://wa.me/17087935511?text='+encodeURIComponent(lines.join('\n')),'_blank');});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
 
