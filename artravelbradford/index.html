@@ -152,4 +152,5 @@ footer{background:#03142c;color:#b9d2e8;padding:44px 0 96px;text-align:center;fo
 function sendWA(e){e.preventDefault();var t='Assalamu alaikum, I am '+document.getElementById('f_name').value+'. Enquiry: '+document.getElementById('f_service').value+'. '+document.getElementById('f_msg').value+' (Phone: '+document.getElementById('f_phone').value+')';window.open('https://wa.me/441274394071?text='+encodeURIComponent(t),'_blank');return false;}
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in');});},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
