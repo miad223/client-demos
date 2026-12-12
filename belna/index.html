@@ -284,4 +284,5 @@ document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefau
 const v=id=>document.getElementById(id).value;
 const msg=`আসসালামু আলাইকুম, আমি ${v('fName')}। ${d['name_en']}-এ বুকিং করতে চাই।\nতারিখ: ${v('fDate')}\nঅতিথি: ${v('fGuests')} জন\nপ্যাকেজ: ${v('fPkg')}\nমোবাইল: ${v('fPhone')}${v('fMsg')?'\nবিশেষ অনুরোধ: '+v('fMsg'):''}`;
 open('https://wa.me/8801401114211?text='+encodeURIComponent(msg),'_blank');});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="bn"></script>
+</body></html>
