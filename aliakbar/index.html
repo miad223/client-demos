@@ -293,4 +293,5 @@ if(window.Swiper){new Swiper('.gallery-swiper',{slidesPerView:1,spaceBetween:22,
 if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);gsap.utils.toArray('.reveal').forEach(function(el){gsap.to(el,{opacity:1,y:0,duration:.85,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}});});}
 else{document.querySelectorAll('.reveal').forEach(function(el){el.style.opacity=1;el.style.transform='none';});}
 document.getElementById('year').textContent=new Date().getFullYear();
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="bn"></script>
+</body></html>

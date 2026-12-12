@@ -228,4 +228,5 @@ if(v("fPrev"))lines.push((L?"পূর্বের প্রতিষ্ঠা�
 if(v("fMsg"))lines.push((L?"বার্তা: ":"Message: ")+v("fMsg"));
 toast.textContent=L?"হোয়াটসঅ্যাপ খুলছে…":"Opening WhatsApp…";toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),3200);
 open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(lines.join("\n")),"_blank");});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="bn"></script>
+</body></html>
