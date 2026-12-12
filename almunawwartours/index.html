@@ -177,5 +177,6 @@ document.getElementById('tripForm').addEventListener('submit',e=>{e.preventDefau
 const lines=['Hello Al-Munawwar, I would like to book an Umrah package.','Name: '+(f.get('name')||''),'Package: '+(f.get('service')||''),'Departure: '+(f.get('from')||'-'),'Travelling with: '+(f.get('to')||'-'),'Travel date: '+(f.get('date')||'-'),'Travellers: '+(f.get('travellers')||'1')];
 if(f.get('msg'))lines.push('Note: '+f.get('msg'));
 window.open('https://wa.me/966506443604?text='+encodeURIComponent(lines.join('\n')),'_blank');});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
 
