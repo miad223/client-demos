@@ -170,4 +170,5 @@ return 'Assalamu alaikum, I am '+(f.get('name')||'')+'. I am interested in: '+(f
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();
 window.open('https://wa.me/447301930371?text='+encodeURIComponent(buildMsg()),'_blank');});
 document.getElementById('emailBtn').addEventListener('click',()=>{location.href='mailto:enquiry@amarbanglaschool.com?subject='+encodeURIComponent('Enquiry — Amar Bangla School')+'&body='+encodeURIComponent(buildMsg());});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>

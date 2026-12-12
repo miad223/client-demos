@@ -189,4 +189,5 @@ $('#waForm').addEventListener('submit',ev=>{ev.preventDefault();const f=ev.targe
 const lines=en?['Assalamualaikum, I want admission information.','Guardian: '+f.gname.value,'Student: '+f.sname.value,'Class/Program: '+f.cls.value,'Phone: '+f.phone.value,'Message: '+(f.msg.value||'-')]
 :['আসসালামু আলাইকুম, আমি ভর্তির তথ্য জানতে চাই।','অভিভাবকের নাম: '+f.gname.value,'শিক্ষার্থীর নাম: '+f.sname.value,'শ্রেণি/বিভাগ: '+f.cls.value,'মোবাইল: '+f.phone.value,'বার্তা: '+(f.msg.value||'-')];
 open('https://wa.me/'+f.dataset.wa+'?text='+encodeURIComponent(lines.join('\n')),'_blank')});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="bn"></script>
+</body></html>
