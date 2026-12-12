@@ -178,4 +178,5 @@ document.getElementById('tripForm').addEventListener('submit',e=>{e.preventDefau
 const lines=['Hello Al Mulla Travels, I would like to plan a trip.','Name: '+(f.get('name')||''),'Service: '+(f.get('service')||''),'Where to: '+(f.get('from')||'-'),'When: '+(f.get('date')||'-')];
 if(f.get('msg'))lines.push('Note: '+f.get('msg'));
 window.open('https://wa.me/96560381243?text='+encodeURIComponent(lines.join('\\n')),'_blank');});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>

@@ -174,4 +174,5 @@ footer img{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:0 au
 function sendWA(e){e.preventDefault();var t="Hello All-In-1 Driving Academy, I am "+document.getElementById('n').value+". I am interested in: "+document.getElementById('s').value+". "+document.getElementById('m').value+" (Phone: "+document.getElementById('p').value+")";window.open("https://wa.me/19802141757?text="+encodeURIComponent(t),'_blank');return false;}
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add('on')})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-</script></body></html>
+</script><script src="../_shared/demo-popup.js" data-lang="en"></script>
+</body></html>
