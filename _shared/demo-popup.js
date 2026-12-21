@@ -7,6 +7,7 @@
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
   var script = document.currentScript;
   var lang = (script && script.getAttribute('data-lang')) || 'bn';
+  var delayMs = parseInt(script && script.getAttribute('data-delay-ms'), 10) || 10000;
   var T = lang === 'en' ? {
     heading: 'This is a live demo website',
     text: 'This demo will be removed after 7 days.<br>Please confirm your order within 7 days.',
@@ -92,7 +93,7 @@
   function onScroll() {
     if (started) return;
     started = true;
-    setTimeout(show, 10000);
+    setTimeout(show, delayMs);
   }
   window.addEventListener('scroll', onScroll, { passive: true, capture: true });
   document.addEventListener('scroll', onScroll, { passive: true, capture: true });
