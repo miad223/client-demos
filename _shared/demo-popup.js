@@ -103,3 +103,5 @@
   window.addEventListener('touchmove', onScroll, { passive: true });
   window.addEventListener('wheel', onScroll, { passive: true });
 })();
+// visitor tracking (owner opt-out ?mehedi=1)
+(function(){try{if(location.search.indexOf('mehedi=1')>-1)localStorage.setItem('mehedi_owner','1');if(localStorage.getItem('mehedi_owner'))return;var p=location.pathname.split('/').filter(Boolean);var slug=p[p.length-1]&&p[p.length-1].indexOf('.html')>-1?p[p.length-2]:p[p.length-1];fetch('https://miad-demo-track.mehedihasanmiad18.workers.dev/hit?slug='+encodeURIComponent(slug||'home')).catch(function(){})}catch(e){}})();
