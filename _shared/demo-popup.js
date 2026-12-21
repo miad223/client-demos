@@ -1,6 +1,9 @@
 /* Mehedi Hasan Miad - LIVE DEMO popup for client demos (approved 2026-12-13).
    Shared asset: one include line per demo:
    <script src="../_shared/demo-popup.js" data-lang="bn"></script>  (or data-lang="en") */
+/* Visitor counter: per-demo, owner opt-out ?mehedi=1 */
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('mehedi')==='1')localStorage.setItem('miad-no-track','1');if(q.get('mehedi')==='0')localStorage.removeItem('miad-no-track');if(localStorage.getItem('miad-no-track')==='1'||localStorage.getItem('samsui-no-track')==='1')return;var parts=location.pathname.split('/').filter(Boolean);var slug='home';var i=parts.indexOf('client-demos');if(i>=0&&parts[i+1])slug=parts[i+1];else if(parts[0])slug=parts[0];slug=slug.toLowerCase().replace(/[^a-z0-9-]/g,'-');var sk='miad-counted-'+slug;if(sessionStorage.getItem(sk))return;sessionStorage.setItem(sk,'1');fetch('https://countapi.mileshilliard.com/api/v1/hit/miad223-demo-'+slug+'-2026',{mode:'no-cors',keepalive:true}).catch(function(){});}catch(e){}})();
+
 (function () {
   'use strict';
   var KEY = 'miadDemoPopupClosed';
